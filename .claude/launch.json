@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": ["/Users/imfinitygpt/Desktop/IMFTRAVEL/frontend/node_modules/.bin/vite", "--port", "5173"],
+      "rootDir": "frontend",
+      "port": 5173
+    }
+  ]
+}
