@@ -38,6 +38,10 @@ const IMPRINT = {
       'Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.',
       'Plattform der EU-Kommission zur Online-Streitbeilegung: ec.europa.eu/consumers/odr',
     ]],
+    ['CHECK24.net Partnerprogramm', [
+      'Wir nehmen am CHECK24.net Partnerprogramm teil. Auf unseren Seiten werden iFrame-Buchungsmasken und andere Werbemittel eingebunden, an denen wir über Transaktionen, zum Beispiel durch Leads und Sales, eine Werbekostenerstattung erhalten können.',
+      'Weitere Informationen zur Datennutzung durch CHECK24.net erhalten Sie in der Datenschutzerklärung von CHECK24.net (www.check24.net).',
+    ]],
     ['Hinweis zu Partnerlinks', [
       'Auf dieser Seite befinden sich Werbe- und Partnerlinks. Sie sind als „Anzeige · Partnerlink" gekennzeichnet. Kommt über einen solchen Link ein Vertrag zustande, erhalten wir eine Provision. Für Sie ändert sich der Preis dadurch nicht.',
     ]],
@@ -67,6 +71,10 @@ const IMPRINT = {
     ['Consumer dispute resolution', [
       'We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.',
       'European Commission platform for online dispute resolution: ec.europa.eu/consumers/odr',
+    ]],
+    ['CHECK24.net partner programme', [
+      'We take part in the CHECK24.net partner programme. Our pages embed iFrame booking forms and other advertising material through which we may receive a commission on transactions such as leads and sales.',
+      'Further information on data use by CHECK24.net is available in the CHECK24.net privacy policy (www.check24.net).',
     ]],
     ['Note on partner links', [
       'This site contains advertising and partner links, labelled “Advertisement · partner link”. If a contract is concluded through such a link, we receive a commission. Your price does not change because of it.',

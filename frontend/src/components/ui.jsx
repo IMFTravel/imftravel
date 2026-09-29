@@ -1,4 +1,34 @@
 // Shared look for every search section, so hotels, cars, loans… feel like one product.
+import { useEffect, useRef } from 'react';
+
+// CHECK24-Vergleichsrechner: die Suche läuft auf UNSERER Seite, nicht auf deren.
+// Den Einbettungscode gibt CHECK24 selbst im Partnerkonto aus (Partner-ID 1178140),
+// deshalb ist er erlaubt — anders als ein nachgebauter Preisvergleich.
+// Der vorgeschriebene Hinweis dazu steht im Impressum.
+// CHECK24 nennt 994 px Mindestbreite, darunter scrollt der Rahmen waagerecht.
+export function C24Rechner({ id, src, data = {}, title }) {
+  const host = useRef(null);
+  useEffect(() => {
+    const el = host.current;
+    if (!el || el.dataset.c24loaded) return;
+    el.dataset.c24loaded = '1';
+    const s = document.createElement('script');
+    s.src = src;
+    s.async = true;
+    el.after(s);
+    return () => s.remove();
+  }, [src]);
+  return (
+    <section style={{ borderRadius: 14, overflow: 'hidden', background: '#fff' }}>
+      <div style={{ overflowX: 'auto' }}>
+        <div ref={host} id={id} style={{ width: '100%', minWidth: 994 }} {...data} />
+      </div>
+      <div style={{ fontSize: 11, color: '#5b6575', padding: '6px 10px', background: '#f4f6f9' }}>
+        {title}
+      </div>
+    </section>
+  );
+}
 
 export const inputStyle = {
   width: '100%',
