@@ -3,7 +3,8 @@ import { searchCars, searchMotorbikes, CAR_CLASSES, MOTO_CLASSES } from '../../d
 import { CHECK24 } from '../../data/partners.js';
 import {
   inputStyle, card, titleStyle, subStyle, priceStyle, message, Field, Row, Button, Chip, Rating,
-  DemoNote, SourceGroups, PartnerLinks, money, localDate, fmtDate, Segmented,
+  SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
+  money, localDate, fmtDate, Segmented,
 } from '../ui.jsx';
 
 export default function CarsSection({ t, onBook, onSearched }) {
@@ -98,7 +99,6 @@ export default function CarsSection({ t, onBook, onSearched }) {
           {/* Echtes Angebot zuerst: CHECK24 zahlt 7 % vom Verkauf, Expedia zahlte
               bis zu 4 % und erst nach der Reise. */}
           <PartnerLinks t={t} partner={CHECK24.name} links={[{ key: 'mietwagen', url: CHECK24.mietwagen }]} />
-          <DemoNote t={t} />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div style={{ color: '#dcefff', fontWeight: 600 }}>
               {query.place}{query.returnPlace.toLowerCase() !== query.place.toLowerCase() ? ` → ${query.returnPlace}` : ''}
@@ -109,8 +109,9 @@ export default function CarsSection({ t, onBook, onSearched }) {
               <Segmented value={sort} onChange={setSort} options={[['price', t.sortPriceAsc], ['rating', t.sortRating]]} />
             </div>
           </div>
-          {shown.length === 0 && <div style={{ ...message, color: 'rgba(160,210,255,0.6)' }}>{t.noResults}</div>}
-          <SourceGroups items={shown} t={t}>
+          {!SHOW_SAMPLE_RESULTS && <PartnerOnlyNote t={t} />}
+          {SHOW_SAMPLE_RESULTS && shown.length === 0 && <div style={{ ...message, color: 'rgba(160,210,255,0.6)' }}>{t.noResults}</div>}
+          {SHOW_SAMPLE_RESULTS && <SourceGroups items={shown} t={t}>
           {(c) => (
             <div key={c.id} style={{ ...card, display: 'flex', gap: 14, padding: 10, flexWrap: 'wrap', alignItems: 'center' }}>
               <img src={c.image} alt="" loading="lazy" style={{ width: 170, height: 110, objectFit: 'cover', borderRadius: 9 }} />
@@ -150,7 +151,7 @@ export default function CarsSection({ t, onBook, onSearched }) {
               </div>
             </div>
           )}
-          </SourceGroups>
+          </SourceGroups>}
         </>
       )}
     </div>

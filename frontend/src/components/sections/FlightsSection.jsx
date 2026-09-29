@@ -5,8 +5,9 @@ import SkeletonCard from '../SkeletonCard.jsx';
 import {
   inputStyle, card, titleStyle, subStyle, priceStyle, message, Field, Row, Button, Chip,
   money, localDate, daysBetween, fmtDate, Segmented, PartnerLinks,
+  PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
 } from '../ui.jsx';
-import { EXPEDIA, FLIGHT_PARTNER_LINKS } from '../../data/partners.js';
+import { EXPEDIA, FLIGHT_PARTNER_LINKS, TRIPCOM } from '../../data/partners.js';
 import { POPULAR_DESTINATIONS } from '../../data/destinations.js';
 
 // "PT11H5M" → "11 Std. 05 Min."
@@ -253,10 +254,12 @@ export default function FlightsSection({ t, onBook, onRoute, onSearched }) {
             data.length === 0
               ? <div style={{ ...message, color: 'rgba(160,210,255,0.6)' }}>{t.noResults}</div>
               : <>
-                  {/* Echter Kanal zuerst: der Partnerblock steht vor unseren Beispieldaten. */}
                   <PartnerLinks t={t} partner={EXPEDIA.name} links={FLIGHT_PARTNER_LINKS} />
-                  {meta?.test && <div style={{ ...message, color: '#ffb070', padding: 0 }}>{t.testNote}</div>}
-                  {data.map((offer) => <FlightCard key={offer.id} offer={offer} t={t} party={party} live={meta?.test === false} onBook={(it) => onBook({ ...it, onRetry: submit })} />)}
+                  <PartnerLinks t={t} partner={TRIPCOM.name} links={[{ key: 'flug', url: TRIPCOM.flug }]} />
+                  {/* Testpreise gehören nicht auf eine Seite, die live ist. */}
+                  {meta?.test && !SHOW_SAMPLE_RESULTS
+                    ? <PartnerOnlyNote t={t} />
+                    : data.map((offer) => <FlightCard key={offer.id} offer={offer} t={t} party={party} live={meta?.test === false} onBook={(it) => onBook({ ...it, onRetry: submit })} />)}
                 </>
           )}
         </div>

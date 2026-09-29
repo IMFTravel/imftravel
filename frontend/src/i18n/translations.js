@@ -84,6 +84,7 @@ export const translations = {
     noMatches: 'Kein Ort gefunden',
     city: 'Stadt, alle Flughäfen',
     testNote: 'Testmodus: Preise und Flüge sind Beispieldaten.',
+    partnerOnly: 'Preise und Verfügbarkeit prüfen Sie direkt bei unserem Partner. Wir zeigen hier bewusst keine Beispielpreise — die Buchung läuft beim Partner, für Sie ändert sich der Preis dadurch nicht.',
   },
 
   EN: {
@@ -158,6 +159,7 @@ export const translations = {
     noMatches: 'No place found',
     city: 'City, all airports',
     testNote: 'Test mode: prices and flights are sample data.',
+    partnerOnly: 'Check prices and availability directly with our partner. We deliberately show no sample prices here — booking happens at the partner, and the price is the same for you.',
   },
 
   RU: {
@@ -233,6 +235,7 @@ export const translations = {
     noMatches: 'Ничего не найдено',
     city: 'Город, все аэропорты',
     testNote: 'Тестовый режим: цены и рейсы — примеры.',
+    partnerOnly: 'Цены и наличие смотрите прямо у партнёра. Примеров цен мы здесь сознательно не показываем — бронирование идёт у партнёра, для вас цена та же.',
   },
 };
 

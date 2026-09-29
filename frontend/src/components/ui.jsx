@@ -171,6 +171,21 @@ export function Rating({ value }) {
 }
 
 // Everything on these screens is sample data until the partner APIs are connected.
+// Solange ein Bereich keine echten Preise hat, zeigen wir dort auch keine.
+// Erfundene Angebote auf einer Seite, die Geld verdient, sind das Schlimmste,
+// was ein Prüfer finden kann — lieber ehrlich zum Partner schicken.
+export const SHOW_SAMPLE_RESULTS = false;
+
+export function PartnerOnlyNote({ t }) {
+  return (
+    <div style={{
+      fontSize: 13, color: '#cfe4ff', background: 'rgba(80,140,220,0.10)',
+      border: '1px solid rgba(120,180,255,0.25)', borderRadius: 10,
+      padding: '10px 12px', textAlign: 'center', lineHeight: 1.5,
+    }}>{t.partnerOnly}</div>
+  );
+}
+
 export function DemoNote({ t }) {
   return (
     <div style={{

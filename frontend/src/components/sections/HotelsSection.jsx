@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { searchHotels, PROPERTY_TYPES } from '../../data/mock.js';
 import { POPULAR_DESTINATIONS } from '../../data/destinations.js';
-import { CHECK24, EXPEDIA } from '../../data/partners.js';
+import { CHECK24, EXPEDIA, TRIPCOM } from '../../data/partners.js';
 import {
   inputStyle, card, titleStyle, subStyle, priceStyle, message, Field, Row, Button, Chip, Stars, Rating,
-  DemoNote, SourceGroups, PartnerLinks, money, localDate, daysBetween, fmtDate, Segmented,
+  SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
+  money, localDate, daysBetween, fmtDate, Segmented,
 } from '../ui.jsx';
 
 export default function HotelsSection({ t, onBook, onSearched }) {
@@ -125,7 +126,7 @@ export default function HotelsSection({ t, onBook, onSearched }) {
           <PartnerLinks t={t} partner={CHECK24.name} links={[{ key: 'pauschalreise', url: CHECK24.pauschalreise }]} />
           {/* CHECK24 hat bei uns nur Pauschalreise; reine Hotelsuche deckt Expedia ab. */}
           <PartnerLinks t={t} partner={EXPEDIA.name} links={[{ key: 'hotel', url: EXPEDIA.hotel }]} />
-          <DemoNote t={t} />
+          <PartnerLinks t={t} partner={TRIPCOM.name} links={[{ key: 'hotel', url: TRIPCOM.hotel }]} />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div style={{ color: '#dcefff', fontWeight: 600 }}>
               {query.city} · {t.results(shown.length)}
@@ -155,11 +156,13 @@ export default function HotelsSection({ t, onBook, onSearched }) {
             <Chip checked={onlyBreakfast} onChange={setOnlyBreakfast}>{t.breakfastIncl}</Chip>
           </div>
 
-          {shown.length === 0
-            ? <div style={{ ...message, color: 'rgba(160,210,255,0.6)' }}>{t.noHotels}</div>
-            : <SourceGroups items={shown} t={t}>
-                {(h) => <HotelCard key={h.id} h={h} t={t} onOpen={() => setOpen(h)} />}
-              </SourceGroups>}
+          {!SHOW_SAMPLE_RESULTS
+            ? <PartnerOnlyNote t={t} />
+            : shown.length === 0
+              ? <div style={{ ...message, color: 'rgba(160,210,255,0.6)' }}>{t.noHotels}</div>
+              : <SourceGroups items={shown} t={t}>
+                  {(h) => <HotelCard key={h.id} h={h} t={t} onOpen={() => setOpen(h)} />}
+                </SourceGroups>}
         </>
       )}
     </div>

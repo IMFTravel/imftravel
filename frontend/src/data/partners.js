@@ -78,3 +78,14 @@ export const FLIGHT_PARTNER_LINKS = [
   { key: 'flug', url: EXPEDIA.flug },
   { key: 'paket', url: EXPEDIA.paket },
 ];
+
+
+// Trip.com Affiliate — AID 7171410, am 29.09.2026 per Mail als aktiv bestätigt.
+// Links aus dem Link-Generator des Partnerkontos (Standort «Imfinity GmbH»),
+// wörtlich übernommen. API bietet Trip.com auf unserer Stufe nicht an, daher
+// laufen Suche und Buchung dort, nicht bei uns.
+export const TRIPCOM = {
+  name: 'Trip.com',
+  flug: 'https://www.trip.com/flights/?Allianceid=7171410&SID=263899721&trip_sub1=&trip_sub3=D20016502',
+  hotel: 'https://www.trip.com/hotels/?Allianceid=7171410&SID=263899721&trip_sub1=&trip_sub3=D20016502',
+};
