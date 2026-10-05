@@ -3,7 +3,7 @@ import { searchCars, searchMotorbikes, CAR_CLASSES, MOTO_CLASSES } from '../../d
 import { CHECK24 } from '../../data/partners.js';
 import {
   inputStyle, card, titleStyle, subStyle, priceStyle, message, Field, Row, Button, Chip, Rating,
-  SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS, C24Rechner,
+  SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
   money, localDate, fmtDate, Segmented,
 } from '../ui.jsx';
 
@@ -98,12 +98,7 @@ export default function CarsSection({ t, onBook, onSearched }) {
         <>
           {/* Echtes Angebot zuerst: CHECK24 zahlt 7 % vom Verkauf, Expedia zahlte
               bis zu 4 % und erst nach der Reise. */}
-          <C24Rechner
-            id="c24pp-rentalcar-iframe"
-            src="https://files.check24.net/widgets/auto/1178140/c24pp-rentalcar-iframe/rentalcar-iframe.js"
-            data={{ 'data-scrollto': 'begin' }}
-            title={t.poweredBy('CHECK24')}
-          />
+          <PartnerLinks t={t} partner={CHECK24.name} links={[{ key: 'mietwagen', url: CHECK24.mietwagen }]} />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div style={{ color: '#dcefff', fontWeight: 600 }}>
               {query.place}{query.returnPlace.toLowerCase() !== query.place.toLowerCase() ? ` → ${query.returnPlace}` : ''}

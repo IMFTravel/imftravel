@@ -4,7 +4,7 @@ import { POPULAR_DESTINATIONS } from '../../data/destinations.js';
 import { CHECK24, EXPEDIA, TRIPCOM } from '../../data/partners.js';
 import {
   inputStyle, card, titleStyle, subStyle, priceStyle, message, Field, Row, Button, Chip, Stars, Rating,
-  SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS, C24Rechner,
+  SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
   money, localDate, daysBetween, fmtDate, Segmented,
 } from '../ui.jsx';
 
@@ -123,13 +123,7 @@ export default function HotelsSection({ t, onBook, onSearched }) {
       {query && (
         <>
           {/* Echte Angebote zuerst — der Partnerblock steht vor unseren Beispieldaten. */}
-          {/* Die Suche bleibt bei uns: eingebetteter Rechner statt Weiterleitung. */}
-          <C24Rechner
-            id="c24pp-package-iframe"
-            src="https://files.check24.net/widgets/auto/1178140/c24pp-package-iframe/package-iframe.js"
-            data={{ 'data-offer': 'allgemein', 'data-scrollto': 'begin', 'data-forward-url': 'no' }}
-            title={t.poweredBy('CHECK24')}
-          />
+          <PartnerLinks t={t} partner={CHECK24.name} links={[{ key: 'pauschalreise', url: CHECK24.pauschalreise }]} />
           {/* CHECK24 hat bei uns nur Pauschalreise; reine Hotelsuche deckt Expedia ab. */}
           <PartnerLinks t={t} partner={EXPEDIA.name} links={[{ key: 'hotel', url: EXPEDIA.hotel }]} />
           <PartnerLinks t={t} partner={TRIPCOM.name} links={[{ key: 'hotel', url: TRIPCOM.hotel }]} />

@@ -1,6 +1,16 @@
 // Shared look for every search section, so hotels, cars, loans… feel like one product.
 import { useEffect, useRef } from 'react';
 
+// NICHT EINSETZEN — am 05.10.2026 zu Ende geprüft und verworfen.
+// Der Rechner läuft zwar auf unserer Seite, bringt aber das CHECK24-Layout mit:
+// Strandbanner, weiße Flächen, Firmenblau. Die Styles im Partnerkonto
+// (Style 10149 Pauschalreise, 10150 Mietwagen, Farben auf unsere Palette)
+// greifen nur an Knöpfen, Kalender und Autocompleter — die Stil-Nummer steckt
+// nachweislich in der Subdomain (p1178140s10149.urlaub.check24.net), das Layout
+// bleibt trotzdem deren. Fremdes iframe, unser CSS kommt nicht hinein.
+// Der Eigentümer will durchgehend unser Glas-Design, also: eigene Formulare,
+// Weiterleitung erst am Schluss. Erst wieder anfassen, wenn CHECK24 ein
+// wirklich freies Theme anbietet.
 // CHECK24-Vergleichsrechner: die Suche läuft auf UNSERER Seite, nicht auf deren.
 // Den Einbettungscode gibt CHECK24 selbst im Partnerkonto aus (Partner-ID 1178140),
 // deshalb ist er erlaubt — anders als ein nachgebauter Preisvergleich.
@@ -19,11 +29,16 @@ export function C24Rechner({ id, src, data = {}, title }) {
     return () => s.remove();
   }, [src]);
   return (
-    <section style={{ borderRadius: 14, overflow: 'hidden', background: '#fff' }}>
+    <section style={{
+      borderRadius: 14, overflow: 'hidden',
+      border: '1px solid rgba(140,190,255,0.18)',
+      background: 'rgba(11,21,36,0.55)',
+      backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)',
+    }}>
       <div style={{ overflowX: 'auto' }}>
         <div ref={host} id={id} style={{ width: '100%', minWidth: 994 }} {...data} />
       </div>
-      <div style={{ fontSize: 11, color: '#5b6575', padding: '6px 10px', background: '#f4f6f9' }}>
+      <div style={{ ...subStyle, marginBottom: 0, fontSize: 11, padding: '7px 11px' }}>
         {title}
       </div>
     </section>
