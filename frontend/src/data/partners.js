@@ -53,33 +53,6 @@ export const INSURANCE_PARTNER_LINKS = [
 ];
 
 
-// Expedia Group Travel Creator Program — Bewerbung am 23.09.2026 angenommen.
-// Anders als bei Tarifcheck/CHECK24 baut man die Links hier selbst: genau so
-// macht es auch der hauseigene Link Builder. camref ist unsere Kennung,
-// creativeref das Werbemittel, landingPage die Zielseite als Parameter.
-// Am 29.09.2026 im Browser geprüft: /Flights-Search landet auf expedia.de/Fluege.
-const EXP = (path) =>
-  'https://www.expedia.com/affiliate?siteid=1&landingPage='
-  + encodeURIComponent('https://www.expedia.de' + path)
-  + '&camref=1110lQI5P&creativeref=1100l86803';
-
-export const EXPEDIA = {
-  name: 'Expedia',
-  flug: EXP('/Flights-Search'),
-  hotel: EXP('/Hotel-Search'),
-  paket: EXP('/Vacation-Packages'),
-  mietwagen: EXP('/Cars'),
-  erlebnisse: EXP('/things-to-do'),
-};
-
-// Flüge: solange der Buchungsanbieter im Testmodus läuft, ist das der einzige
-// Kanal im Flugbereich, der wirklich zahlt.
-export const FLIGHT_PARTNER_LINKS = [
-  { key: 'flug', url: EXPEDIA.flug },
-  { key: 'paket', url: EXPEDIA.paket },
-];
-
-
 // Trip.com Affiliate — AID 7171410, am 29.09.2026 per Mail als aktiv bestätigt.
 // Links aus dem Link-Generator des Partnerkontos (Standort «Imfinity GmbH»),
 // wörtlich übernommen. API bietet Trip.com auf unserer Stufe nicht an, daher

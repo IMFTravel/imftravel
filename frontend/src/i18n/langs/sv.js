@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Jämför hos vår partner ${name}`,
   adLabel: 'Annons · partnerlänk',
   partnerNote: (name) => `Jämförelsen sker hos ${name}. Vi får provision för det, och priset för dig är detsamma.`,
-  partnerLinks: { kredit: 'Jämför lån', baufinanzierung: 'Bolån', krankenzusatz: 'Kompletterande sjukvårdsförsäkring', haftpflicht: 'Ansvarsförsäkring', kfz: 'Bilförsäkring', motorrad: 'MC-försäkring' },
+  partnerLinks: { kreditkarte: `Kreditkort med reseförsäkring`, girokonto: `Gratis lönekonto`, pauschalreise: `Paket: flyg + hotell`, mietwagen: `Jämför hyrbilar`, hotel: `Jämför hotell`, flug: `Jämför flyg`, kredit: 'Jämför lån', baufinanzierung: 'Bolån', krankenzusatz: 'Kompletterande sjukvårdsförsäkring', haftpflicht: 'Ansvarsförsäkring', kfz: 'Bilförsäkring', motorrad: 'MC-försäkring' },
   sources: { direct: 'Direkt hos oss', partnerA: 'Partnerkanal A (exempeldata)', partnerB: 'Partnerkanal B (exempeldata)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'erbjudande', other: 'erbjudanden' })}`,
   back: 'Tillbaka till jordgloben',
@@ -319,7 +319,6 @@ export default {
   privacy: `Integritet`,
   terms: `Villkor`,
   retrySearch: `Sök igen`,
-  popularDestinations: `Populära resmål — sök med ett klick`,
   operatedBy: (name) => `utförs av ${name}`,
   ticketedBy: (name) => `Biljetten utfärdas av ${name}`,
   cardFailed: `Kortet bekräftades inte. Kontrollera uppgifterna eller använd ett annat kort.`,
@@ -331,4 +330,6 @@ export default {
   liveNote: `Köpet skapar ett bindande transportavtal med flygbolaget. Biljetten utfärdas direkt och beloppet dras. Flygbiljetter är normalt undantagna från ångerrätten.`,
   liveConfirm: `Jag har kontrollerat flyget, namnen och uppgifterna och köper bindande.`,
   loanExample: `Representativt exempel (§ 17 PAngV): lånebelopp 10 000 €, löptid 48 månader, fast ränta 6,49 % per år, effektiv ränta 6,68 %, 48 betalningar à 236,94 €, totalt 11 373,12 €. Förmedlat via vår partner; långivare är respektive institut.`,
+  poweredBy: (name) => `Jämförelse och bokning tillhandahålls av ${name}. Vi får provision för det; priset är detsamma för dig.`,
+  partnerOnly: `Kontrollera priser och tillgänglighet direkt hos vår partner. Vi visar medvetet inga exempelpriser här — bokningen sker hos partnern och priset är detsamma för dig.`,
 };

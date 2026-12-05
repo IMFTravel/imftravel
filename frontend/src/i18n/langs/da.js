@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Sammenlign hos vores partner ${name}`,
   adLabel: 'Annonce · partnerlink',
   partnerNote: (name) => `Sammenligningen foregår hos ${name}. Vi får en provision for det, og prisen er den samme for dig.`,
-  partnerLinks: { kredit: 'Lånesammenligning', baufinanzierung: 'Boliglån', krankenzusatz: 'Supplerende sundhedsforsikring', haftpflicht: 'Ansvarsforsikring', kfz: 'Bilforsikring', motorrad: 'Motorcykelforsikring' },
+  partnerLinks: { kreditkarte: `Kreditkort med rejseforsikring`, girokonto: `Gratis lønkonto`, pauschalreise: `Pakke: fly + hotel`, mietwagen: `Sammenlign lejebiler`, hotel: `Sammenlign hoteller`, flug: `Sammenlign flyrejser`, kredit: 'Lånesammenligning', baufinanzierung: 'Boliglån', krankenzusatz: 'Supplerende sundhedsforsikring', haftpflicht: 'Ansvarsforsikring', kfz: 'Bilforsikring', motorrad: 'Motorcykelforsikring' },
   sources: { direct: 'Direkte hos os', partnerA: 'Partnerkanal A (eksempeldata)', partnerB: 'Partnerkanal B (eksempeldata)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'tilbud', other: 'tilbud' })}`,
   back: 'Tilbage til globussen',
@@ -319,7 +319,6 @@ export default {
   privacy: `Privatliv`,
   terms: `Vilkår`,
   retrySearch: `Søg igen`,
-  popularDestinations: `Populære destinationer — ét klik`,
   operatedBy: (name) => `udføres af ${name}`,
   ticketedBy: (name) => `Billetten udstedes af ${name}`,
   cardFailed: `Kortet blev ikke bekræftet. Tjek oplysningerne, eller brug et andet kort.`,
@@ -331,4 +330,6 @@ export default {
   liveNote: `Købet skaber en bindende befordringsaftale med flyselskabet. Billetten udstedes straks, og beløbet trækkes. Flybilletter er som regel undtaget fra fortrydelsesretten.`,
   liveConfirm: `Jeg har kontrolleret flyet, navnene og oplysningerne og køber bindende.`,
   loanExample: `Repræsentativt eksempel (§ 17 PAngV): lånebeløb 10.000 €, løbetid 48 måneder, fast rente 6,49 % p.a., ÅOP 6,68 %, 48 ydelser à 236,94 €, i alt 11.373,12 €. Formidlet via vores partner; långiver er det pågældende institut.`,
+  poweredBy: (name) => `Sammenligning og booking leveres af ${name}. Vi får provision for det; prisen er den samme for dig.`,
+  partnerOnly: `Tjek priser og ledighed direkte hos vores partner. Vi viser bevidst ingen eksempelpriser her — bookingen sker hos partneren, og prisen er den samme for dig.`,
 };

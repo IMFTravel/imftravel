@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `提携先 ${name} で比較`,
   adLabel: '広告 · 提携リンク',
   partnerNote: (name) => `比較は ${name} のサイトで行われます。当社はそこから手数料を受け取りますが、お客様の料金は変わりません。`,
-  partnerLinks: { kredit: 'ローン比較', baufinanzierung: '住宅ローン', krankenzusatz: '医療保険の上乗せ', haftpflicht: '個人賠償責任保険', kfz: '自動車保険', motorrad: 'バイク保険' },
+  partnerLinks: { kreditkarte: `旅行保険付きクレジットカード`, girokonto: `手数料無料の決済口座`, pauschalreise: `パッケージ：航空券＋ホテル`, mietwagen: `レンタカーを比較`, hotel: `ホテルを比較`, flug: `航空券を比較`, kredit: 'ローン比較', baufinanzierung: '住宅ローン', krankenzusatz: '医療保険の上乗せ', haftpflicht: '個人賠償責任保険', kfz: '自動車保険', motorrad: 'バイク保険' },
   sources: { direct: '当社が直接取り扱い', partnerA: '提携チャネル A（サンプルデータ）', partnerB: '提携チャネル B（サンプルデータ）' },
   offersFrom: (n) => `${n}件のプラン`,
   back: '地球儀に戻る',
@@ -321,7 +321,6 @@ export default {
   privacy: `プライバシー`,
   terms: `利用条件`,
   retrySearch: `もう一度検索`,
-  popularDestinations: `人気の行き先 — ワンクリックで検索`,
   operatedBy: (name) => `運航：${name}`,
   ticketedBy: (name) => `発券：${name}`,
   cardFailed: `カードが確認できませんでした。入力内容をご確認いただくか、別のカードをお使いください。`,
@@ -333,4 +332,6 @@ export default {
   liveNote: `購入により航空会社との運送契約が確定します。航空券は直ちに発券され、代金が請求されます。航空券は通常、クーリングオフの対象外です。`,
   liveConfirm: `便名・氏名・内容を確認し、確定で購入します。`,
   loanExample: `代表例（§ 17 PAngV）：借入額 10,000 €、期間 48 か月、固定金利 年 6.49 %、実質年率 6.68 %、月々 236.94 € × 48 回、総額 11,373.12 €。当社提携先を通じた仲介で、貸主は各金融機関です。`,
+  poweredBy: (name) => `比較と予約は ${name} が提供します。当社は手数料を受け取りますが、お客様の価格は変わりません。`,
+  partnerOnly: `料金と空き状況はパートナーのサイトで直接ご確認ください。ここでは参考価格をあえて表示していません。予約はパートナーで行われ、価格は変わりません。`,
 };

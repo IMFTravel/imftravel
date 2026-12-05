@@ -20,7 +20,7 @@ export default {
   partnerBlock: (name) => `Vertailu kumppanimme ${name} sivustolla`,
   adLabel: 'Mainos · kumppanilinkki',
   partnerNote: (name) => `Vertailu tehdään ${name} sivustolla. Saamme siitä palkkion, eikä hinta muutu sinulle.`,
-  partnerLinks: { kredit: 'Lainavertailu', baufinanzierung: 'Asuntolaina', krankenzusatz: 'Täydentävä sairausvakuutus', haftpflicht: 'Vastuuvakuutus', kfz: 'Autovakuutus', motorrad: 'Moottoripyörävakuutus' },
+  partnerLinks: { kreditkarte: `Luottokortti matkavakuutuksella`, girokonto: `Maksuton käyttötili`, pauschalreise: `Paketti: lento + hotelli`, mietwagen: `Vertaa vuokra-autoja`, hotel: `Vertaa hotelleja`, flug: `Vertaa lentoja`, kredit: 'Lainavertailu', baufinanzierung: 'Asuntolaina', krankenzusatz: 'Täydentävä sairausvakuutus', haftpflicht: 'Vastuuvakuutus', kfz: 'Autovakuutus', motorrad: 'Moottoripyörävakuutus' },
   sources: { direct: 'Suoraan meidän kauttamme', partnerA: 'Kumppanikanava A (esimerkkitiedot)', partnerB: 'Kumppanikanava B (esimerkkitiedot)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'tarjous', other: 'tarjousta' })}`,
   back: 'Takaisin maapallolle',
@@ -390,7 +390,6 @@ export default {
   privacy: `Tietosuoja`,
   terms: `Ehdot`,
   retrySearch: `Hae uudelleen`,
-  popularDestinations: `Suositut kohteet — haku yhdellä klikkauksella`,
   operatedBy: (name) => `liikennöi ${name}`,
   ticketedBy: (name) => `Lipun myöntää ${name}`,
   cardFailed: `Korttia ei vahvistettu. Tarkista tiedot tai käytä toista korttia.`,
@@ -402,4 +401,6 @@ export default {
   liveNote: `Osto luo sitovan kuljetussopimuksen lentoyhtiön kanssa. Lippu myönnetään heti ja summa veloitetaan. Lentoliput on yleensä rajattu peruuttamisoikeuden ulkopuolelle.`,
   liveConfirm: `Olen tarkistanut lennon, nimet ja tiedot ja ostan sitovasti.`,
   loanExample: `Edustava esimerkki (§ 17 PAngV): lainamäärä 10 000 €, laina-aika 48 kuukautta, kiinteä korko 6,49 % vuodessa, todellinen vuosikorko 6,68 %, 48 erää à 236,94 €, yhteensä 11 373,12 €. Välitetty kumppanimme kautta; luotonantaja on kyseinen laitos.`,
+  poweredBy: (name) => `Vertailun ja varauksen tarjoaa ${name}. Saamme siitä palkkion; sinulle hinta ei muutu.`,
+  partnerOnly: `Tarkista hinnat ja saatavuus suoraan kumppaniltamme. Emme näytä tässä tarkoituksella esimerkkihintoja — varaus tehdään kumppanilla ja hinta on sinulle sama.`,
 };

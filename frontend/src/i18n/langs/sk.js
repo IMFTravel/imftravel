@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `Porovnanie u nášho partnera ${name}`,
   adLabel: 'Reklama · partnerský odkaz',
   partnerNote: (name) => `Porovnanie prebieha u ${name}. Dostávame za to províziu, cena sa pre vás nemení.`,
-  partnerLinks: { kredit: 'Porovnanie pôžičiek', baufinanzierung: 'Hypotéka', krankenzusatz: 'Doplnkové zdravotné poistenie', haftpflicht: 'Poistenie zodpovednosti', kfz: 'Poistenie vozidla', motorrad: 'Poistenie motocykla' },
+  partnerLinks: { kreditkarte: `Kreditná karta s cestovným poistením`, girokonto: `Bežný účet zadarmo`, pauschalreise: `Balík: let + hotel`, mietwagen: `Porovnať požičovne áut`, hotel: `Porovnať hotely`, flug: `Porovnať lety`, kredit: 'Porovnanie pôžičiek', baufinanzierung: 'Hypotéka', krankenzusatz: 'Doplnkové zdravotné poistenie', haftpflicht: 'Poistenie zodpovednosti', kfz: 'Poistenie vozidla', motorrad: 'Poistenie motocykla' },
   sources: { direct: 'Priamo u nás v ponuke', partnerA: 'Partnerský kanál A (ukážkové údaje)', partnerB: 'Partnerský kanál B (ukážkové údaje)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'ponuka', few: 'ponuky', many: 'ponuky', other: 'ponúk' })}`,
   back: 'Späť na glóbus',
@@ -327,7 +327,6 @@ export default {
   privacy: `Súkromie`,
   terms: `Podmienky`,
   retrySearch: `Hľadať znova`,
-  popularDestinations: `Obľúbené destinácie — jedným kliknutím`,
   operatedBy: (name) => `vykonáva ${name}`,
   ticketedBy: (name) => `Letenku vystavuje ${name}`,
   cardFailed: `Karta nebola potvrdená. Skontrolujte údaje alebo použite inú kartu.`,
@@ -339,4 +338,6 @@ export default {
   liveNote: `Kúpou vzniká záväzná prepravná zmluva s leteckou spoločnosťou. Letenka sa vystaví ihneď a suma sa strhne. Letenky sú spravidla vylúčené z práva na odstúpenie.`,
   liveConfirm: `Skontroloval som let, mená aj údaje a kupujem záväzne.`,
   loanExample: `Reprezentatívny príklad (§ 17 PAngV): výška úveru 10 000 €, doba 48 mesiacov, fixná úroková sadzba 6,49 % ročne, RPMN 6,68 %, 48 splátok po 236,94 €, celkom 11 373,12 €. Sprostredkované cez nášho partnera; veriteľom je príslušná inštitúcia.`,
+  poweredBy: (name) => `Porovnanie a rezerváciu zabezpečuje ${name}. Dostávame za to províziu; pre vás sa cena nemení.`,
+  partnerOnly: `Ceny a dostupnosť overte priamo u nášho partnera. Zámerne tu neukazujeme vzorové ceny — rezervácia prebieha u partnera a cena je pre vás rovnaká.`,
 };

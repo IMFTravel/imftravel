@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `Compara en nuestro socio ${name}`,
   adLabel: 'Publicidad · enlace de socio',
   partnerNote: (name) => `La comparación se realiza en ${name}. Nosotros recibimos una comisión por ello y para ti el precio no cambia.`,
-  partnerLinks: { kredit: 'Comparar préstamos', baufinanzierung: 'Hipoteca', krankenzusatz: 'Seguro médico complementario', haftpflicht: 'Seguro de responsabilidad civil', kfz: 'Seguro de coche', motorrad: 'Seguro de moto' },
+  partnerLinks: { kreditkarte: `Tarjeta de crédito con seguro de viaje`, girokonto: `Cuenta corriente gratuita`, pauschalreise: `Paquete: vuelo + hotel`, mietwagen: `Comparar coches de alquiler`, hotel: `Comparar hoteles`, flug: `Comparar vuelos`, kredit: 'Comparar préstamos', baufinanzierung: 'Hipoteca', krankenzusatz: 'Seguro médico complementario', haftpflicht: 'Seguro de responsabilidad civil', kfz: 'Seguro de coche', motorrad: 'Seguro de moto' },
   sources: { direct: 'Publicado directamente por nosotros', partnerA: 'Canal de socio A (datos de ejemplo)', partnerB: 'Canal de socio B (datos de ejemplo)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'oferta', other: 'ofertas' })}`,
   back: 'Volver al globo',
@@ -320,7 +320,6 @@ export default {
   privacy: `Privacidad`,
   terms: `Condiciones`,
   retrySearch: `Repetir búsqueda`,
-  popularDestinations: `Destinos populares — busca con un clic`,
   operatedBy: (name) => `operado por ${name}`,
   ticketedBy: (name) => `Billete emitido por ${name}`,
   cardFailed: `No se ha confirmado la tarjeta. Revisa los datos o usa otra tarjeta.`,
@@ -332,4 +331,6 @@ export default {
   liveNote: `La compra genera un contrato de transporte vinculante con la aerolínea. El billete se emite de inmediato y se cobra el importe. Los billetes de avión quedan normalmente excluidos del derecho de desistimiento.`,
   liveConfirm: `He comprobado el vuelo, los nombres y los datos y compro de forma vinculante.`,
   loanExample: `Ejemplo representativo (§ 17 PAngV): importe del préstamo 10.000 €, plazo 48 meses, tipo deudor fijo 6,49 % anual, TAE 6,68 %, 48 cuotas de 236,94 €, importe total 11.373,12 €. Intermediado por nuestro socio; el prestamista es la entidad correspondiente.`,
+  poweredBy: (name) => `La comparación y la reserva las ofrece ${name}. Recibimos una comisión por ello; para ti el precio no cambia.`,
+  partnerOnly: `Consulta precios y disponibilidad directamente con nuestro socio. Aquí no mostramos precios de ejemplo a propósito: la reserva se hace en el socio y el precio para ti es el mismo.`,
 };

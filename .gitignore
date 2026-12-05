@@ -23,3 +23,18 @@ Thumbs.db
 # Logs
 *.log
 npm-debug.log*
+
+# Перенос из ChatGPT и рабочие заметки: репозиторий ПУБЛИЧНЫЙ — партнёрские ID,
+# деловая переписка и макеты наружу не отдаём. Лежит только локально.
+docs/
+CLAUDE.md
+affiliate_email_drafts.md
+affiliate_emails_*.md
+HANDOFF.md
+HOTELIER-KABINETT.md
+PARTNER-STATUS.md
+
+# Локальные настройки Claude Code: в settings.local.json лежат разрешённые
+# команды вместе с токеном Vercel — в публичный репозиторий им нельзя.
+.claude/settings.local.json
+.claude/worktrees/

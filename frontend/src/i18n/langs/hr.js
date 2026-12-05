@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `Usporedba kod našeg partnera ${name}`,
   adLabel: 'Oglas · partnerska poveznica',
   partnerNote: (name) => `Usporedba se odvija kod ${name}. Mi za to dobivamo proviziju, a za vas se cijena ne mijenja.`,
-  partnerLinks: { kredit: 'Usporedba kredita', baufinanzierung: 'Stambeni kredit', krankenzusatz: 'Dopunsko zdravstveno osiguranje', haftpflicht: 'Osiguranje od odgovornosti', kfz: 'Osiguranje automobila', motorrad: 'Osiguranje motocikla' },
+  partnerLinks: { kreditkarte: `Kreditna kartica s putnim osiguranjem`, girokonto: `Besplatni tekući račun`, pauschalreise: `Paket: let + hotel`, mietwagen: `Usporedi najam vozila`, hotel: `Usporedi hotele`, flug: `Usporedi letove`, kredit: 'Usporedba kredita', baufinanzierung: 'Stambeni kredit', krankenzusatz: 'Dopunsko zdravstveno osiguranje', haftpflicht: 'Osiguranje od odgovornosti', kfz: 'Osiguranje automobila', motorrad: 'Osiguranje motocikla' },
   sources: { direct: 'Izravno kod nas', partnerA: 'Partnerski kanal A (primjeri)', partnerB: 'Partnerski kanal B (primjeri)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'ponuda', few: 'ponude', other: 'ponuda' })}`,
   back: 'Natrag na globus',
@@ -328,7 +328,6 @@ export default {
   privacy: `Privatnost`,
   terms: `Uvjeti`,
   retrySearch: `Ponovi pretragu`,
-  popularDestinations: `Popularna odredišta — jednim klikom`,
   operatedBy: (name) => `izvodi ${name}`,
   ticketedBy: (name) => `Kartu izdaje ${name}`,
   cardFailed: `Kartica nije potvrđena. Provjerite podatke ili upotrijebite drugu karticu.`,
@@ -340,4 +339,6 @@ export default {
   liveNote: `Kupnjom nastaje obvezujući ugovor o prijevozu sa zrakoplovnom tvrtkom. Karta se izdaje odmah i iznos se naplaćuje. Zrakoplovne karte obično su isključene iz prava na odustanak.`,
   liveConfirm: `Provjerio sam let, imena i podatke i kupujem obvezujuće.`,
   loanExample: `Reprezentativni primjer (§ 17 PAngV): iznos kredita 10.000 €, rok 48 mjeseci, fiksna kamata 6,49 % godišnje, EKS 6,68 %, 48 rata po 236,94 €, ukupno 11.373,12 €. Posredovano preko našeg partnera; kreditor je odgovarajuća institucija.`,
+  poweredBy: (name) => `Usporedbu i rezervaciju pruža ${name}. Za to dobivamo proviziju; za vas se cijena ne mijenja.`,
+  partnerOnly: `Cijene i dostupnost provjerite izravno kod našeg partnera. Ovdje namjerno ne prikazujemo primjere cijena — rezervacija ide kod partnera, a cijena je za vas ista.`,
 };

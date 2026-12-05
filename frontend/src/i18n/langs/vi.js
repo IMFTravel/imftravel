@@ -15,7 +15,7 @@ export default {
   partnerBlock: (name) => `So sánh tại đối tác ${name} của chúng tôi`,
   adLabel: 'Quảng cáo · liên kết đối tác',
   partnerNote: (name) => `Việc so sánh diễn ra tại ${name}. Chúng tôi nhận hoa hồng từ đó, còn giá của Quý khách không thay đổi.`,
-  partnerLinks: { kredit: 'So sánh khoản vay', baufinanzierung: 'Vay mua nhà', krankenzusatz: 'Bảo hiểm sức khỏe bổ sung', haftpflicht: 'Bảo hiểm trách nhiệm dân sự', kfz: 'Bảo hiểm ô tô', motorrad: 'Bảo hiểm xe máy' },
+  partnerLinks: { kreditkarte: `Thẻ tín dụng kèm bảo hiểm du lịch`, girokonto: `Tài khoản thanh toán miễn phí`, pauschalreise: `Gói: vé máy bay + khách sạn`, mietwagen: `So sánh thuê xe`, hotel: `So sánh khách sạn`, flug: `So sánh chuyến bay`, kredit: 'So sánh khoản vay', baufinanzierung: 'Vay mua nhà', krankenzusatz: 'Bảo hiểm sức khỏe bổ sung', haftpflicht: 'Bảo hiểm trách nhiệm dân sự', kfz: 'Bảo hiểm ô tô', motorrad: 'Bảo hiểm xe máy' },
   sources: { direct: 'Niêm yết trực tiếp tại chúng tôi', partnerA: 'Kênh đối tác A (dữ liệu mẫu)', partnerB: 'Kênh đối tác B (dữ liệu mẫu)' },
   offersFrom: (n) => `${n} ưu đãi`,
   back: 'Quay lại quả địa cầu',
@@ -320,7 +320,6 @@ export default {
   privacy: `Quyền riêng tư`,
   terms: `Điều kiện`,
   retrySearch: `Tìm lại`,
-  popularDestinations: `Điểm đến phổ biến — tìm chỉ với một cú nhấp`,
   operatedBy: (name) => `khai thác bởi ${name}`,
   ticketedBy: (name) => `Vé do ${name} xuất`,
   cardFailed: `Thẻ chưa được xác nhận. Vui lòng kiểm tra thông tin hoặc dùng thẻ khác.`,
@@ -332,4 +331,6 @@ export default {
   liveNote: `Việc mua tạo ra hợp đồng vận chuyển ràng buộc với hãng hàng không. Vé được xuất ngay và số tiền bị trừ. Vé máy bay thường không thuộc quyền rút lui.`,
   liveConfirm: `Tôi đã kiểm tra chuyến bay, tên và chi tiết, và mua với hiệu lực ràng buộc.`,
   loanExample: `Ví dụ tiêu biểu (§ 17 PAngV): số tiền vay 10.000 €, thời hạn 48 tháng, lãi suất cố định 6,49 % mỗi năm, lãi suất thực tế hằng năm 6,68 %, 48 kỳ × 236,94 €, tổng 11.373,12 €. Được thu xếp qua đối tác của chúng tôi; bên cho vay là tổ chức tương ứng.`,
+  poweredBy: (name) => `Việc so sánh và đặt chỗ do ${name} cung cấp. Chúng tôi nhận hoa hồng cho việc này; giá với bạn không thay đổi.`,
+  partnerOnly: `Vui lòng kiểm tra giá và tình trạng còn chỗ trực tiếp tại đối tác của chúng tôi. Chúng tôi cố ý không hiển thị giá mẫu ở đây — việc đặt chỗ diễn ra tại đối tác và giá với bạn vẫn như vậy.`,
 };

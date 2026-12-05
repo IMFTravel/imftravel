@@ -20,7 +20,7 @@ export default {
   partnerBlock: (name) => `Salīdzinājums pie mūsu partnera ${name}`,
   adLabel: 'Reklāma · partnera saite',
   partnerNote: (name) => `Salīdzinājums notiek ${name} vietnē. Mēs par to saņemam komisiju, bet jums cena nemainās.`,
-  partnerLinks: { kredit: 'Kredītu salīdzinājums', baufinanzierung: 'Mājokļa kredīts', krankenzusatz: 'Papildu veselības apdrošināšana', haftpflicht: 'Civiltiesiskās atbildības apdrošināšana', kfz: 'Auto apdrošināšana', motorrad: 'Motocikla apdrošināšana' },
+  partnerLinks: { kreditkarte: `Kredītkarte ar ceļojumu apdrošināšanu`, girokonto: `Bezmaksas norēķinu konts`, pauschalreise: `Pakete: lidojums + viesnīca`, mietwagen: `Salīdzināt auto nomu`, hotel: `Salīdzināt viesnīcas`, flug: `Salīdzināt lidojumus`, kredit: 'Kredītu salīdzinājums', baufinanzierung: 'Mājokļa kredīts', krankenzusatz: 'Papildu veselības apdrošināšana', haftpflicht: 'Civiltiesiskās atbildības apdrošināšana', kfz: 'Auto apdrošināšana', motorrad: 'Motocikla apdrošināšana' },
   sources: { direct: 'Tieši pie mums', partnerA: 'Partnera kanāls A (parauga dati)', partnerB: 'Partnera kanāls B (parauga dati)' },
   offersFrom: (n) => `${n} ${p(n, { zero: 'piedāvājumu', one: 'piedāvājums', other: 'piedāvājumi' })}`,
   back: 'Atpakaļ pie globusa',
@@ -390,7 +390,6 @@ export default {
   privacy: `Privātums`,
   terms: `Noteikumi`,
   retrySearch: `Meklēt vēlreiz`,
-  popularDestinations: `Populāri galamērķi — meklē ar vienu klikšķi`,
   operatedBy: (name) => `izpilda ${name}`,
   ticketedBy: (name) => `Biļeti izsniedz ${name}`,
   cardFailed: `Karte netika apstiprināta. Pārbaudiet datus vai izmantojiet citu karti.`,
@@ -402,4 +401,6 @@ export default {
   liveNote: `Pirkums rada saistošu pārvadājuma līgumu ar aviokompāniju. Biļete tiek izsniegta nekavējoties un summa norakstīta. Aviobiļetēm atteikuma tiesības parasti nav piemērojamas.`,
   liveConfirm: `Esmu pārbaudījis lidojumu, vārdus un datus un pērku saistoši.`,
   loanExample: `Reprezentatīvs piemērs (§ 17 PAngV): aizdevuma summa 10 000 €, termiņš 48 mēneši, fiksēta likme 6,49 % gadā, GPL 6,68 %, 48 maksājumi pa 236,94 €, kopā 11 373,12 €. Starpniecība caur mūsu partneri; aizdevējs ir attiecīgā iestāde.`,
+  poweredBy: (name) => `Salīdzinājumu un rezervāciju nodrošina ${name}. Par to saņemam komisijas maksu; jums cena nemainās.`,
+  partnerOnly: `Cenas un pieejamību pārbaudiet tieši pie mūsu partnera. Šeit apzināti nerādām paraugcenas — rezervācija notiek pie partnera, un cena jums ir tāda pati.`,
 };

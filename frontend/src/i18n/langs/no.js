@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Sammenlign hos vår partner ${name}`,
   adLabel: 'Annonse · partnerlenke',
   partnerNote: (name) => `Sammenligningen skjer hos ${name}. Vi får provisjon for det, og prisen din endrer seg ikke.`,
-  partnerLinks: { kredit: 'Lånesammenligning', baufinanzierung: 'Boliglån', krankenzusatz: 'Helseforsikring som tillegg', haftpflicht: 'Ansvarsforsikring', kfz: 'Bilforsikring', motorrad: 'MC-forsikring' },
+  partnerLinks: { kreditkarte: `Kredittkort med reiseforsikring`, girokonto: `Gratis brukskonto`, pauschalreise: `Pakke: fly + hotell`, mietwagen: `Sammenlign leiebiler`, hotel: `Sammenlign hoteller`, flug: `Sammenlign flyreiser`, kredit: 'Lånesammenligning', baufinanzierung: 'Boliglån', krankenzusatz: 'Helseforsikring som tillegg', haftpflicht: 'Ansvarsforsikring', kfz: 'Bilforsikring', motorrad: 'MC-forsikring' },
   sources: { direct: 'Direkte hos oss', partnerA: 'Partnerkanal A (eksempeldata)', partnerB: 'Partnerkanal B (eksempeldata)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'tilbud', other: 'tilbud' })}`,
   back: 'Tilbake til globusen',
@@ -319,7 +319,6 @@ export default {
   privacy: `Personvern`,
   terms: `Vilkår`,
   retrySearch: `Søk på nytt`,
-  popularDestinations: `Populære reisemål — søk med ett klikk`,
   operatedBy: (name) => `utføres av ${name}`,
   ticketedBy: (name) => `Billetten utstedes av ${name}`,
   cardFailed: `Kortet ble ikke bekreftet. Sjekk opplysningene eller bruk et annet kort.`,
@@ -331,4 +330,6 @@ export default {
   liveNote: `Kjøpet skaper en bindende transportavtale med flyselskapet. Billetten utstedes umiddelbart og beløpet trekkes. Flybilletter er som regel unntatt fra angreretten.`,
   liveConfirm: `Jeg har kontrollert flyet, navnene og opplysningene og kjøper bindende.`,
   loanExample: `Representativt eksempel (§ 17 PAngV): lånebeløp 10 000 €, løpetid 48 måneder, fast rente 6,49 % p.a., effektiv årsrente 6,68 %, 48 terminer à 236,94 €, totalt 11 373,12 €. Formidlet via vår partner; långiver er den aktuelle institusjonen.`,
+  poweredBy: (name) => `Sammenligning og bestilling leveres av ${name}. Vi får provisjon for det; prisen er den samme for deg.`,
+  partnerOnly: `Sjekk priser og ledighet direkte hos partneren vår. Vi viser bevisst ingen eksempelpriser her — bestillingen skjer hos partneren, og prisen er den samme for deg.`,
 };

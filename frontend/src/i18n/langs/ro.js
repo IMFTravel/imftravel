@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `Comparație la partenerul nostru ${name}`,
   adLabel: 'Publicitate · link partener',
   partnerNote: (name) => `Comparația se face la ${name}. Noi primim un comision pentru aceasta, iar pentru dumneavoastră prețul rămâne același.`,
-  partnerLinks: { kredit: 'Comparare credite', baufinanzierung: 'Credit ipotecar', krankenzusatz: 'Asigurare de sănătate suplimentară', haftpflicht: 'Asigurare de răspundere civilă', kfz: 'Asigurare auto', motorrad: 'Asigurare moto' },
+  partnerLinks: { kreditkarte: `Card de credit cu asigurare de călătorie`, girokonto: `Cont curent gratuit`, pauschalreise: `Pachet: zbor + hotel`, mietwagen: `Compară închirieri auto`, hotel: `Compară hoteluri`, flug: `Compară zboruri`, kredit: 'Comparare credite', baufinanzierung: 'Credit ipotecar', krankenzusatz: 'Asigurare de sănătate suplimentară', haftpflicht: 'Asigurare de răspundere civilă', kfz: 'Asigurare auto', motorrad: 'Asigurare moto' },
   sources: { direct: 'Direct la noi', partnerA: 'Canal partener A (date exemplificative)', partnerB: 'Canal partener B (date exemplificative)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'ofertă', few: 'oferte', other: 'de oferte' })}`,
   back: 'Înapoi la glob',
@@ -328,7 +328,6 @@ export default {
   privacy: `Confidențialitate`,
   terms: `Condiții`,
   retrySearch: `Caută din nou`,
-  popularDestinations: `Destinații populare — caută dintr-un clic`,
   operatedBy: (name) => `operat de ${name}`,
   ticketedBy: (name) => `Biletul este emis de ${name}`,
   cardFailed: `Cardul nu a fost confirmat. Verificați datele sau folosiți alt card.`,
@@ -340,4 +339,6 @@ export default {
   liveNote: `Cumpărarea creează un contract de transport obligatoriu cu compania aeriană. Biletul este emis imediat, iar suma este debitată. Biletele de avion sunt de regulă excluse de la dreptul de retragere.`,
   liveConfirm: `Am verificat zborul, numele și datele și cumpăr în mod obligatoriu.`,
   loanExample: `Exemplu reprezentativ (§ 17 PAngV): suma creditului 10.000 €, durata 48 de luni, dobândă fixă 6,49 % pe an, DAE 6,68 %, 48 de rate a 236,94 €, total 11.373,12 €. Intermediat prin partenerul nostru; creditorul este instituția respectivă.`,
+  poweredBy: (name) => `Compararea și rezervarea sunt asigurate de ${name}. Primim un comision pentru aceasta; pentru dumneavoastră prețul nu se schimbă.`,
+  partnerOnly: `Verificați prețurile și disponibilitatea direct la partenerul nostru. Nu afișăm aici prețuri orientative în mod intenționat — rezervarea are loc la partener, iar prețul pentru dumneavoastră este același.`,
 };

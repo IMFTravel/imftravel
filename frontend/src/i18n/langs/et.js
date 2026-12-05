@@ -20,7 +20,7 @@ export default {
   partnerBlock: (name) => `Võrdlus meie partneri ${name} juures`,
   adLabel: 'Reklaam · partnerlink',
   partnerNote: (name) => `Võrdlus toimub ${name} lehel. Meie saame selle eest vahendustasu, teie jaoks hind ei muutu.`,
-  partnerLinks: { kredit: 'Laenude võrdlus', baufinanzierung: 'Kodulaen', krankenzusatz: 'Täiendav tervisekindlustus', haftpflicht: 'Vastutuskindlustus', kfz: 'Autokindlustus', motorrad: 'Mootorratta kindlustus' },
+  partnerLinks: { kreditkarte: `Reisikindlustusega krediitkaart`, girokonto: `Tasuta arvelduskonto`, pauschalreise: `Pakett: lend + hotell`, mietwagen: `Võrdle rendiautosid`, hotel: `Võrdle hotelle`, flug: `Võrdle lende`, kredit: 'Laenude võrdlus', baufinanzierung: 'Kodulaen', krankenzusatz: 'Täiendav tervisekindlustus', haftpflicht: 'Vastutuskindlustus', kfz: 'Autokindlustus', motorrad: 'Mootorratta kindlustus' },
   sources: { direct: 'Otse meie kaudu', partnerA: 'Partnerikanal A (näidisandmed)', partnerB: 'Partnerikanal B (näidisandmed)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'pakkumine', other: 'pakkumist' })}`,
   back: 'Tagasi gloobuse juurde',
@@ -390,7 +390,6 @@ export default {
   privacy: `Privaatsus`,
   terms: `Tingimused`,
   retrySearch: `Otsi uuesti`,
-  popularDestinations: `Populaarsed sihtkohad — üks klõps`,
   operatedBy: (name) => `teostab ${name}`,
   ticketedBy: (name) => `Pileti väljastab ${name}`,
   cardFailed: `Kaarti ei kinnitatud. Kontrollige andmeid või kasutage teist kaarti.`,
@@ -402,4 +401,6 @@ export default {
   liveNote: `Ost loob lennufirmaga siduva veolepingu. Pilet väljastatakse kohe ja summa võetakse maha. Lennupiletid on taganemisõigusest tavaliselt välistatud.`,
   liveConfirm: `Olen kontrollinud lennu, nimed ja andmed ning ostan siduvalt.`,
   loanExample: `Näidisarvutus (§ 17 PAngV): laenusumma 10 000 €, tähtaeg 48 kuud, fikseeritud intress 6,49 % aastas, krediidi kulukuse määr 6,68 %, 48 makset à 236,94 €, kokku 11 373,12 €. Vahendatud meie partneri kaudu; laenuandja on vastav krediidiasutus.`,
+  poweredBy: (name) => `Võrdluse ja broneeringu pakub ${name}. Saame selle eest vahendustasu; teie jaoks hind ei muutu.`,
+  partnerOnly: `Hindu ja saadavust kontrollige otse meie partneri juures. Me ei näita siin meelega näidishindu — broneering toimub partneri juures ja hind on teie jaoks sama.`,
 };

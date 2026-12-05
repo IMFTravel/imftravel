@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Hamkorimiz ${name} saytida taqqoslash`,
   adLabel: 'Reklama · hamkor havolasi',
   partnerNote: (name) => `Taqqoslash ${name} saytida amalga oshadi. Biz buning uchun komissiya olamiz, siz uchun narx o‘zgarmaydi.`,
-  partnerLinks: { kredit: 'Kreditlarni taqqoslash', baufinanzierung: 'Ipoteka', krankenzusatz: 'Qo‘shimcha tibbiy sug‘urta', haftpflicht: 'Javobgarlik sug‘urtasi', kfz: 'Avtosug‘urta', motorrad: 'Mototsikl sug‘urtasi' },
+  partnerLinks: { kreditkarte: `Sayohat sug'urtasi bilan kredit karta`, girokonto: `Bepul joriy hisob`, pauschalreise: `Paket: reys + mehmonxona`, mietwagen: `Ijara avtomobillarini solishtirish`, hotel: `Mehmonxonalarni solishtirish`, flug: `Reyslarni solishtirish`, kredit: 'Kreditlarni taqqoslash', baufinanzierung: 'Ipoteka', krankenzusatz: 'Qo‘shimcha tibbiy sug‘urta', haftpflicht: 'Javobgarlik sug‘urtasi', kfz: 'Avtosug‘urta', motorrad: 'Mototsikl sug‘urtasi' },
   sources: { direct: 'Bevosita bizda', partnerA: 'Hamkor kanali A (namunaviy ma’lumotlar)', partnerB: 'Hamkor kanali B (namunaviy ma’lumotlar)' },
   offersFrom: (n) => `${n} ta taklif`,
   back: 'Globusga qaytish',
@@ -319,7 +319,6 @@ export default {
   privacy: `Maxfiylik`,
   terms: `Shartlar`,
   retrySearch: `Qidiruvni takrorlash`,
-  popularDestinations: `Mashhur yo'nalishlar — bir bosishda`,
   operatedBy: (name) => `${name} amalga oshiradi`,
   ticketedBy: (name) => `Chiptani ${name} rasmiylashtiradi`,
   cardFailed: `Karta tasdiqlanmadi. Ma'lumotlarni tekshiring yoki boshqa kartadan foydalaning.`,
@@ -331,4 +330,6 @@ export default {
   liveNote: `Sotib olish aviakompaniya bilan majburiy tashish shartnomasini yaratadi. Chipta darhol rasmiylashtiriladi va summa yechib olinadi. Aviachiptalar odatda voz kechish huquqidan tashqarida.`,
   liveConfirm: `Reysni, ismlarni va tafsilotlarni tekshirdim va majburiy tarzda sotib olaman.`,
   loanExample: `Namunaviy misol (§ 17 PAngV): kredit summasi 10 000 €, muddat 48 oy, qat'iy stavka yillik 6,49 %, samarali yillik stavka 6,68 %, 48 to'lov × 236,94 €, jami 11 373,12 €. Hamkorimiz orqali rasmiylashtiriladi; qarz beruvchi tegishli muassasa.`,
+  poweredBy: (name) => `Solishtirish va bronni ${name} taqdim etadi. Buning uchun komissiya olamiz; siz uchun narx o'zgarmaydi.`,
+  partnerOnly: `Narxlar va mavjudlikni to'g'ridan-to'g'ri hamkorimizda tekshiring. Bu yerda namunaviy narxlarni ataylab ko'rsatmaymiz — bron hamkorda amalga oshiriladi va narx siz uchun o'zgarmaydi.`,
 };

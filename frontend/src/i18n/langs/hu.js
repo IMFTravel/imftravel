@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `Összehasonlítás partnerünknél: ${name}`,
   adLabel: 'Hirdetés · partnerlink',
   partnerNote: (name) => `Az összehasonlítás a(z) ${name} oldalán zajlik. Ezért jutalékot kapunk, az Ön ára viszont nem változik.`,
-  partnerLinks: { kredit: 'Hitelek összehasonlítása', baufinanzierung: 'Lakáshitel', krankenzusatz: 'Kiegészítő egészségbiztosítás', haftpflicht: 'Felelősségbiztosítás', kfz: 'Gépjármű-biztosítás', motorrad: 'Motorbiztosítás' },
+  partnerLinks: { kreditkarte: `Hitelkártya utasbiztosítással`, girokonto: `Ingyenes bankszámla`, pauschalreise: `Csomag: repülő + szálloda`, mietwagen: `Bérautók összehasonlítása`, hotel: `Szállodák összehasonlítása`, flug: `Repülőjáratok összehasonlítása`, kredit: 'Hitelek összehasonlítása', baufinanzierung: 'Lakáshitel', krankenzusatz: 'Kiegészítő egészségbiztosítás', haftpflicht: 'Felelősségbiztosítás', kfz: 'Gépjármű-biztosítás', motorrad: 'Motorbiztosítás' },
   sources: { direct: 'Közvetlenül nálunk', partnerA: 'Partnercsatorna A (mintaadatok)', partnerB: 'Partnercsatorna B (mintaadatok)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'ajánlat', other: 'ajánlat' })}`,
   back: 'Vissza a földgömbhöz',
@@ -328,7 +328,6 @@ export default {
   privacy: `Adatvédelem`,
   terms: `Feltételek`,
   retrySearch: `Keresés újra`,
-  popularDestinations: `Népszerű úti célok — egy kattintás`,
   operatedBy: (name) => `üzemelteti: ${name}`,
   ticketedBy: (name) => `A jegyet kiállítja: ${name}`,
   cardFailed: `A kártyát nem sikerült megerősíteni. Ellenőrizze az adatokat, vagy használjon másik kártyát.`,
@@ -340,4 +339,6 @@ export default {
   liveNote: `A vásárlás kötelező érvényű fuvarozási szerződést hoz létre a légitársasággal. A jegy azonnal kiállításra kerül, az összeget levonjuk. A repülőjegyek rendszerint ki vannak zárva az elállási jogból.`,
   liveConfirm: `Ellenőriztem a járatot, a neveket és az adatokat, és kötelező érvénnyel vásárolok.`,
   loanExample: `Reprezentatív példa (§ 17 PAngV): hitelösszeg 10.000 €, futamidő 48 hónap, fix kamat évi 6,49 %, THM 6,68 %, 48 részlet à 236,94 €, összesen 11.373,12 €. Partnerünkön keresztül közvetítve; a hitelező az adott intézmény.`,
+  poweredBy: (name) => `Az összehasonlítást és a foglalást a ${name} biztosítja. Ezért jutalékot kapunk; az Ön ára nem változik.`,
+  partnerOnly: `Az árakat és az elérhetőséget közvetlenül partnerünknél ellenőrizze. Itt szándékosan nem mutatunk mintaárakat — a foglalás a partnernél történik, és az ár az Ön számára ugyanaz.`,
 };

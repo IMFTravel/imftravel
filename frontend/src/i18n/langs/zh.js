@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `在合作伙伴 ${name} 比价`,
   adLabel: '广告 · 合作伙伴链接',
   partnerNote: (name) => `比价在 ${name} 完成。我们会因此获得佣金，您支付的价格不变。`,
-  partnerLinks: { kredit: '贷款比价', baufinanzierung: '住房贷款', krankenzusatz: '补充医疗保险', haftpflicht: '责任保险', kfz: '车险', motorrad: '摩托车保险' },
+  partnerLinks: { kreditkarte: `含旅行保险的信用卡`, girokonto: `免费活期账户`, pauschalreise: `套餐：机票 + 酒店`, mietwagen: `比较租车`, hotel: `比较酒店`, flug: `比较机票`, kredit: '贷款比价', baufinanzierung: '住房贷款', krankenzusatz: '补充医疗保险', haftpflicht: '责任保险', kfz: '车险', motorrad: '摩托车保险' },
   sources: { direct: '由我们直接提供', partnerA: '合作渠道 A（示例数据）', partnerB: '合作渠道 B（示例数据）' },
   offersFrom: (n) => `${n} 个报价`,
   back: '返回地球',
@@ -321,7 +321,6 @@ export default {
   privacy: `隐私`,
   terms: `条款`,
   retrySearch: `重新搜索`,
-  popularDestinations: `热门目的地 — 一键搜索`,
   operatedBy: (name) => `由 ${name} 执飞`,
   ticketedBy: (name) => `由 ${name} 出票`,
   cardFailed: `银行卡未通过验证。请检查信息或改用其他卡。`,
@@ -333,4 +332,6 @@ export default {
   liveNote: `购买后即与航空公司订立具有约束力的运输合同。机票立即出票并扣款。机票通常不适用撤回权。`,
   liveConfirm: `我已核对航班、姓名和各项信息，确认具约束力地购买。`,
   loanExample: `代表性示例（§ 17 PAngV）：贷款金额 10,000 €，期限 48 个月，固定年利率 6.49 %，实际年利率 6.68 %，48 期每期 236.94 €，合计 11,373.12 €。通过我们的合作伙伴办理，贷款方为相应机构。`,
+  poweredBy: (name) => `比较与预订由 ${name} 提供。我们因此获得佣金，您的价格不会改变。`,
+  partnerOnly: `请直接在合作伙伴处查看价格和空房情况。我们在此有意不展示示例价格——预订在合作伙伴处完成，价格对您保持不变。`,
 };

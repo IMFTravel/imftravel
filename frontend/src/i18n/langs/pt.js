@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `Compare no nosso parceiro ${name}`,
   adLabel: 'Publicidade · link de parceiro',
   partnerNote: (name) => `A comparação decorre em ${name}. Recebemos uma comissão por isso e o preço para si mantém-se igual.`,
-  partnerLinks: { kredit: 'Comparar créditos', baufinanzierung: 'Crédito habitação', krankenzusatz: 'Seguro de saúde complementar', haftpflicht: 'Seguro de responsabilidade civil', kfz: 'Seguro automóvel', motorrad: 'Seguro de mota' },
+  partnerLinks: { kreditkarte: `Cartão de crédito com seguro de viagem`, girokonto: `Conta à ordem gratuita`, pauschalreise: `Pacote: voo + hotel`, mietwagen: `Comparar aluguer de carros`, hotel: `Comparar hotéis`, flug: `Comparar voos`, kredit: 'Comparar créditos', baufinanzierung: 'Crédito habitação', krankenzusatz: 'Seguro de saúde complementar', haftpflicht: 'Seguro de responsabilidade civil', kfz: 'Seguro automóvel', motorrad: 'Seguro de mota' },
   sources: { direct: 'Listado diretamente connosco', partnerA: 'Canal de parceiro A (dados de exemplo)', partnerB: 'Canal de parceiro B (dados de exemplo)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'oferta', other: 'ofertas' })}`,
   back: 'Voltar ao globo',
@@ -320,7 +320,6 @@ export default {
   privacy: `Privacidade`,
   terms: `Condições`,
   retrySearch: `Repetir pesquisa`,
-  popularDestinations: `Destinos populares — pesquisa com um clique`,
   operatedBy: (name) => `operado por ${name}`,
   ticketedBy: (name) => `Bilhete emitido por ${name}`,
   cardFailed: `O cartão não foi confirmado. Verifique os dados ou use outro cartão.`,
@@ -332,4 +331,6 @@ export default {
   liveNote: `A compra cria um contrato de transporte vinculativo com a companhia aérea. O bilhete é emitido de imediato e o valor debitado. Os bilhetes de avião estão normalmente excluídos do direito de livre resolução.`,
   liveConfirm: `Verifiquei o voo, os nomes e os dados e compro de forma vinculativa.`,
   loanExample: `Exemplo representativo (§ 17 PAngV): montante do empréstimo 10.000 €, prazo 48 meses, taxa fixa 6,49 % ao ano, TAEG 6,68 %, 48 prestações de 236,94 €, total 11.373,12 €. Intermediado pelo nosso parceiro; o mutuante é a instituição correspondente.`,
+  poweredBy: (name) => `A comparação e a reserva são fornecidas por ${name}. Recebemos uma comissão por isso; para si o preço não muda.`,
+  partnerOnly: `Verifique preços e disponibilidade diretamente no nosso parceiro. Não mostramos aqui preços de exemplo de propósito — a reserva é feita no parceiro e o preço para si é o mesmo.`,
 };

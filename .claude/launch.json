@@ -3,10 +3,26 @@
   "configurations": [
     {
       "name": "frontend",
-      "runtimeExecutable": "/opt/homebrew/bin/node",
-      "runtimeArgs": ["/Users/imfinitygpt/Desktop/IMFTRAVEL/frontend/node_modules/.bin/vite", "--port", "5173"],
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5173"
+      ],
       "rootDir": "frontend",
       "port": 5173
+    },
+    {
+      "name": "backend",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "set -a; [ -f .env.local ] && . ./.env.local; set +a; ALLOWED_ORIGINS=http://localhost:5173 npm start"
+      ],
+      "rootDir": "backend",
+      "port": 3001
     }
   ]
 }

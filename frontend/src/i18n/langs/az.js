@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Tərəfdaşımız ${name} saytında müqayisə`,
   adLabel: 'Reklam · tərəfdaş linki',
   partnerNote: (name) => `Müqayisə ${name} saytında aparılır. Bunun üçün biz komissiya alırıq, sizin üçün qiymət dəyişmir.`,
-  partnerLinks: { kredit: 'Kredit müqayisəsi', baufinanzierung: 'İpoteka krediti', krankenzusatz: 'Əlavə tibbi sığorta', haftpflicht: 'Mülki məsuliyyət sığortası', kfz: 'Avtomobil sığortası', motorrad: 'Motosiklet sığortası' },
+  partnerLinks: { kreditkarte: `Səyahət sığortalı kredit kartı`, girokonto: `Pulsuz cari hesab`, pauschalreise: `Paket: uçuş + otel`, mietwagen: `İcarə avtomobillərini müqayisə et`, hotel: `Otelləri müqayisə et`, flug: `Uçuşları müqayisə et`, kredit: 'Kredit müqayisəsi', baufinanzierung: 'İpoteka krediti', krankenzusatz: 'Əlavə tibbi sığorta', haftpflicht: 'Mülki məsuliyyət sığortası', kfz: 'Avtomobil sığortası', motorrad: 'Motosiklet sığortası' },
   sources: { direct: 'Birbaşa bizdə siyahıda', partnerA: 'Tərəfdaş kanalı A (nümunə məlumatlar)', partnerB: 'Tərəfdaş kanalı B (nümunə məlumatlar)' },
   offersFrom: (n) => `${n} təklif`,
   back: 'Qlobusa qayıt',
@@ -319,7 +319,6 @@ export default {
   privacy: `Məxfilik`,
   terms: `Şərtlər`,
   retrySearch: `Axtarışı təkrarla`,
-  popularDestinations: `Populyar istiqamətlər — bir kliklə`,
   operatedBy: (name) => `${name} tərəfindən icra olunur`,
   ticketedBy: (name) => `Bilet ${name} tərəfindən rəsmiləşdirilir`,
   cardFailed: `Kart təsdiqlənmədi. Məlumatları yoxlayın və ya başqa kart istifadə edin.`,
@@ -331,4 +330,6 @@ export default {
   liveNote: `Alış aviaşirkətlə bağlayıcı daşıma müqaviləsi yaradır. Bilet dərhal rəsmiləşdirilir və məbləğ silinir. Aviabiletlər adətən imtina hüququndan kənardır.`,
   liveConfirm: `Uçuşu, adları və detalları yoxladım və bağlayıcı şəkildə alıram.`,
   loanExample: `Nümunəvi misal (§ 17 PAngV): kredit məbləği 10.000 €, müddət 48 ay, sabit faiz 6,49 % illik, effektiv illik faiz 6,68 %, 48 ödəniş × 236,94 €, cəmi 11.373,12 €. Tərəfdaşımız vasitəsilə rəsmiləşdirilir, kreditor müvafiq bankdır.`,
+  poweredBy: (name) => `Müqayisə və bron ${name} tərəfindən təmin edilir. Bunun üçün komissiya alırıq; sizin üçün qiymət dəyişmir.`,
+  partnerOnly: `Qiymətləri və mövcudluğu birbaşa tərəfdaşımızda yoxlayın. Burada nümunə qiymətləri qəsdən göstərmirik — bron tərəfdaşda baş verir, qiymət sizin üçün eynidir.`,
 };

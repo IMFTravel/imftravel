@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Bandingkan di rakan kongsi kami ${name}`,
   adLabel: 'Iklan · pautan rakan kongsi',
   partnerNote: (name) => `Perbandingan dijalankan di ${name}. Kami menerima komisen daripadanya, harga untuk anda tidak berubah.`,
-  partnerLinks: { kredit: 'Bandingkan pinjaman', baufinanzierung: 'Pembiayaan rumah', krankenzusatz: 'Insurans kesihatan tambahan', haftpflicht: 'Insurans liabiliti', kfz: 'Insurans kereta', motorrad: 'Insurans motosikal' },
+  partnerLinks: { kreditkarte: `Kad kredit dengan insurans perjalanan`, girokonto: `Akaun semasa percuma`, pauschalreise: `Pakej: penerbangan + hotel`, mietwagen: `Bandingkan sewa kereta`, hotel: `Bandingkan hotel`, flug: `Bandingkan penerbangan`, kredit: 'Bandingkan pinjaman', baufinanzierung: 'Pembiayaan rumah', krankenzusatz: 'Insurans kesihatan tambahan', haftpflicht: 'Insurans liabiliti', kfz: 'Insurans kereta', motorrad: 'Insurans motosikal' },
   sources: { direct: 'Disenaraikan terus dengan kami', partnerA: 'Saluran rakan kongsi A (data contoh)', partnerB: 'Saluran rakan kongsi B (data contoh)' },
   offersFrom: (n) => `${n} tawaran`,
   back: 'Kembali ke glob',
@@ -318,7 +318,6 @@ export default {
   privacy: `Privasi`,
   terms: `Terma`,
   retrySearch: `Cari semula`,
-  popularDestinations: `Destinasi popular — cari dengan satu klik`,
   operatedBy: (name) => `dikendalikan oleh ${name}`,
   ticketedBy: (name) => `Tiket dikeluarkan oleh ${name}`,
   cardFailed: `Kad tidak disahkan. Sila semak butiran atau gunakan kad lain.`,
@@ -330,4 +329,6 @@ export default {
   liveNote: `Pembelian mewujudkan kontrak pengangkutan yang mengikat dengan syarikat penerbangan. Tiket dikeluarkan serta-merta dan jumlahnya dicaj. Tiket penerbangan lazimnya dikecualikan daripada hak pembatalan.`,
   liveConfirm: `Saya telah menyemak penerbangan, nama dan butiran, dan membeli secara mengikat.`,
   loanExample: `Contoh mewakili (§ 17 PAngV): jumlah pinjaman 10.000 €, tempoh 48 bulan, kadar tetap 6,49 % setahun, kadar tahunan efektif 6,68 %, 48 ansuran × 236,94 €, jumlah 11.373,12 €. Diuruskan melalui rakan kongsi kami; pemberi pinjaman ialah institusi berkenaan.`,
+  poweredBy: (name) => `Perbandingan dan tempahan disediakan oleh ${name}. Kami menerima komisen untuknya; harga untuk anda tidak berubah.`,
+  partnerOnly: `Semak harga dan ketersediaan terus dengan rakan kongsi kami. Kami sengaja tidak menunjukkan contoh harga di sini — tempahan berlaku di rakan kongsi dan harganya sama untuk anda.`,
 };

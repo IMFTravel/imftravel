@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `Confronta presso il nostro partner ${name}`,
   adLabel: 'Pubblicità · link partner',
   partnerNote: (name) => `Il confronto avviene su ${name}. Noi riceviamo una commissione, per te il prezzo non cambia.`,
-  partnerLinks: { kredit: 'Confronto prestiti', baufinanzierung: 'Mutuo casa', krankenzusatz: 'Assicurazione sanitaria integrativa', haftpflicht: 'Responsabilità civile', kfz: 'Assicurazione auto', motorrad: 'Assicurazione moto' },
+  partnerLinks: { kreditkarte: `Carta di credito con assicurazione viaggio`, girokonto: `Conto corrente gratuito`, pauschalreise: `Pacchetto: volo + hotel`, mietwagen: `Confronta i noleggi auto`, hotel: `Confronta gli hotel`, flug: `Confronta i voli`, kredit: 'Confronto prestiti', baufinanzierung: 'Mutuo casa', krankenzusatz: 'Assicurazione sanitaria integrativa', haftpflicht: 'Responsabilità civile', kfz: 'Assicurazione auto', motorrad: 'Assicurazione moto' },
   sources: { direct: 'Proposto direttamente da noi', partnerA: 'Canale partner A (dati di esempio)', partnerB: 'Canale partner B (dati di esempio)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'offerta', other: 'offerte' })}`,
   back: 'Torna al globo',
@@ -320,7 +320,6 @@ export default {
   privacy: `Privacy`,
   terms: `Condizioni`,
   retrySearch: `Ripeti la ricerca`,
-  popularDestinations: `Destinazioni popolari — cerca con un clic`,
   operatedBy: (name) => `operato da ${name}`,
   ticketedBy: (name) => `Biglietto emesso da ${name}`,
   cardFailed: `La carta non è stata confermata. Controlla i dati o usa un'altra carta.`,
@@ -332,4 +331,6 @@ export default {
   liveNote: `L'acquisto crea un contratto di trasporto vincolante con la compagnia aerea. Il biglietto viene emesso subito e l'importo addebitato. I biglietti aerei sono di norma esclusi dal diritto di recesso.`,
   liveConfirm: `Ho verificato il volo, i nomi e i dati e acquisto in modo vincolante.`,
   loanExample: `Esempio rappresentativo (§ 17 PAngV): importo del prestito 10.000 €, durata 48 mesi, tasso fisso 6,49 % annuo, TAEG 6,68 %, 48 rate da 236,94 €, totale 11.373,12 €. Intermediato tramite il nostro partner; il finanziatore è l'istituto corrispondente.`,
+  poweredBy: (name) => `Il confronto e la prenotazione sono forniti da ${name}. Riceviamo una commissione; per te il prezzo non cambia.`,
+  partnerOnly: `Verifica prezzi e disponibilità direttamente presso il nostro partner. Qui non mostriamo volutamente prezzi di esempio: la prenotazione avviene dal partner e il prezzo per te è lo stesso.`,
 };

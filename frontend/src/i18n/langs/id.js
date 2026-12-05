@@ -15,7 +15,7 @@ export default {
   partnerBlock: (name) => `Bandingkan di mitra kami ${name}`,
   adLabel: 'Iklan · tautan mitra',
   partnerNote: (name) => `Perbandingan berjalan di ${name}. Kami menerima komisi dari itu, harga untuk Anda tidak berubah.`,
-  partnerLinks: { kredit: 'Bandingkan kredit', baufinanzierung: 'Kredit rumah', krankenzusatz: 'Asuransi kesehatan tambahan', haftpflicht: 'Asuransi tanggung jawab', kfz: 'Asuransi mobil', motorrad: 'Asuransi motor' },
+  partnerLinks: { kreditkarte: `Kartu kredit dengan asuransi perjalanan`, girokonto: `Rekening giro gratis`, pauschalreise: `Paket: penerbangan + hotel`, mietwagen: `Bandingkan sewa mobil`, hotel: `Bandingkan hotel`, flug: `Bandingkan penerbangan`, kredit: 'Bandingkan kredit', baufinanzierung: 'Kredit rumah', krankenzusatz: 'Asuransi kesehatan tambahan', haftpflicht: 'Asuransi tanggung jawab', kfz: 'Asuransi mobil', motorrad: 'Asuransi motor' },
   sources: { direct: 'Terdaftar langsung di kami', partnerA: 'Kanal mitra A (data contoh)', partnerB: 'Kanal mitra B (data contoh)' },
   offersFrom: (n) => `${n} penawaran`,
   back: 'Kembali ke globe',
@@ -320,7 +320,6 @@ export default {
   privacy: `Privasi`,
   terms: `Ketentuan`,
   retrySearch: `Cari lagi`,
-  popularDestinations: `Destinasi populer — cari dengan sekali klik`,
   operatedBy: (name) => `dioperasikan oleh ${name}`,
   ticketedBy: (name) => `Tiket diterbitkan oleh ${name}`,
   cardFailed: `Kartu tidak dikonfirmasi. Periksa datanya atau gunakan kartu lain.`,
@@ -332,4 +331,6 @@ export default {
   liveNote: `Pembelian menciptakan kontrak pengangkutan yang mengikat dengan maskapai. Tiket diterbitkan seketika dan jumlahnya ditagih. Tiket pesawat umumnya dikecualikan dari hak pembatalan.`,
   liveConfirm: `Saya telah memeriksa penerbangan, nama, dan detailnya, dan membeli secara mengikat.`,
   loanExample: `Contoh representatif (§ 17 PAngV): jumlah pinjaman 10.000 €, jangka waktu 48 bulan, bunga tetap 6,49 % per tahun, suku bunga efektif tahunan 6,68 %, 48 angsuran × 236,94 €, total 11.373,12 €. Diperantarai melalui mitra kami; pemberi pinjaman adalah lembaga terkait.`,
+  poweredBy: (name) => `Perbandingan dan pemesanan disediakan oleh ${name}. Kami menerima komisi untuk itu; harga bagi Anda tidak berubah.`,
+  partnerOnly: `Periksa harga dan ketersediaan langsung di mitra kami. Kami sengaja tidak menampilkan contoh harga di sini — pemesanan dilakukan di mitra dan harganya sama bagi Anda.`,
 };

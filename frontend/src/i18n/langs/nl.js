@@ -16,7 +16,7 @@ export default {
   partnerBlock: (name) => `Vergelijk bij onze partner ${name}`,
   adLabel: 'Advertentie · partnerlink',
   partnerNote: (name) => `De vergelijking loopt bij ${name}. Wij ontvangen daarvoor een commissie; voor u blijft de prijs gelijk.`,
-  partnerLinks: { kredit: 'Leningen vergelijken', baufinanzierung: 'Hypotheek', krankenzusatz: 'Aanvullende zorgverzekering', haftpflicht: 'Aansprakelijkheidsverzekering', kfz: 'Autoverzekering', motorrad: 'Motorverzekering' },
+  partnerLinks: { kreditkarte: `Creditcard met reisverzekering`, girokonto: `Gratis betaalrekening`, pauschalreise: `Pakket: vlucht + hotel`, mietwagen: `Huurauto's vergelijken`, hotel: `Hotels vergelijken`, flug: `Vluchten vergelijken`, kredit: 'Leningen vergelijken', baufinanzierung: 'Hypotheek', krankenzusatz: 'Aanvullende zorgverzekering', haftpflicht: 'Aansprakelijkheidsverzekering', kfz: 'Autoverzekering', motorrad: 'Motorverzekering' },
   sources: { direct: 'Rechtstreeks bij ons', partnerA: 'Partnerkanaal A (voorbeeldgegevens)', partnerB: 'Partnerkanaal B (voorbeeldgegevens)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'aanbieding', other: 'aanbiedingen' })}`,
   back: 'Terug naar de globe',
@@ -319,7 +319,6 @@ export default {
   privacy: `Privacy`,
   terms: `Voorwaarden`,
   retrySearch: `Opnieuw zoeken`,
-  popularDestinations: `Populaire bestemmingen — zoeken met één klik`,
   operatedBy: (name) => `uitgevoerd door ${name}`,
   ticketedBy: (name) => `Ticket uitgegeven door ${name}`,
   cardFailed: `De kaart is niet bevestigd. Controleer de gegevens of gebruik een andere kaart.`,
@@ -331,4 +330,6 @@ export default {
   liveNote: `Met de aankoop ontstaat een bindende vervoersovereenkomst met de luchtvaartmaatschappij. Het ticket wordt direct uitgegeven en het bedrag afgeschreven. Vliegtickets zijn doorgaans uitgesloten van het herroepingsrecht.`,
   liveConfirm: `Ik heb de vlucht, de namen en de gegevens gecontroleerd en koop bindend.`,
   loanExample: `Representatief voorbeeld (§ 17 PAngV): kredietbedrag 10.000 €, looptijd 48 maanden, vaste rente 6,49 % per jaar, jaarlijks kostenpercentage 6,68 %, 48 termijnen van 236,94 €, totaal 11.373,12 €. Bemiddeld via onze partner; de kredietgever is de betreffende instelling.`,
+  poweredBy: (name) => `Vergelijking en boeking worden geleverd door ${name}. Wij ontvangen daarvoor een commissie; voor u verandert de prijs niet.`,
+  partnerOnly: `Controleer prijzen en beschikbaarheid rechtstreeks bij onze partner. We tonen hier bewust geen voorbeeldprijzen — de boeking loopt bij de partner en de prijs is voor u hetzelfde.`,
 };

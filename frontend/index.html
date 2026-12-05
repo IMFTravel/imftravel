@@ -1,14 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IMFtravel — Explore the World</title>
-    <meta name="description" content="Search flights, hotels and cars worldwide" />
+    <title>IMFtravel — Flüge und Hotels weltweit vergleichen</title>
+    <meta name="description" content="Flüge und Hotels weltweit vergleichen — einfach auf den Globus tippen und suchen. In 41 Sprachen, ohne Cookies und ohne Tracking." />
+    <link rel="canonical" href="https://imftravel.de/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#03081a" />
+
+    <!-- What a link to the site looks like when it is shared. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="IMFtravel" />
+    <meta property="og:title" content="IMFtravel — Flüge und Hotels weltweit vergleichen" />
+    <meta property="og:description" content="Flüge und Hotels weltweit vergleichen — einfach auf den Globus tippen und suchen." />
+    <meta property="og:url" content="https://imftravel.de/" />
+    <meta property="og:locale" content="de_DE" />
+    <!-- og:image bewusst noch nicht gesetzt: lieber keine Vorschau als ein 404. -->
+    <meta name="twitter:card" content="summary" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Who runs this site, in the form search engines read. Same facts as the Impressum. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "IMFtravel",
+      "url": "https://imftravel.de/",
+      "inLanguage": ["de", "en", "ru"],
+      "publisher": {
+        "@type": "Organization",
+        "name": "IMFINITY GmbH",
+        "url": "https://imftravel.de/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rochenweg 2",
+          "postalCode": "70378",
+          "addressLocality": "Stuttgart",
+          "addressCountry": "DE"
+        },
+        "telephone": "+49 711 93964900",
+        "email": "info@imfinity.de"
+      }
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <!-- The app renders into #root. This block is what a crawler sees before the
+         JavaScript runs, and what a visitor sees if it never runs at all. -->
+    <noscript>
+      <h1>IMFtravel — Flüge und Hotels weltweit vergleichen</h1>
+      <p>
+        IMFtravel vergleicht Flüge, Hotels und Mietwagen weltweit. Die Suche läuft über
+        einen Globus: Ort antippen, Datum wählen, Angebote vergleichen. Die Oberfläche
+        gibt es in 41 Sprachen. Die Seite setzt keine Cookies und kein Tracking ein.
+      </p>
+      <p>Für die Suche wird JavaScript benötigt. Bitte aktivieren Sie es in Ihrem Browser.</p>
+      <p>Betreiber: IMFINITY GmbH, Rochenweg 2, 70378 Stuttgart, info@imfinity.de</p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

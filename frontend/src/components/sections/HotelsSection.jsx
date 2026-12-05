@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { searchHotels, PROPERTY_TYPES } from '../../data/mock.js';
-import { POPULAR_DESTINATIONS } from '../../data/destinations.js';
-import { CHECK24, EXPEDIA, TRIPCOM } from '../../data/partners.js';
+import { CHECK24, TRIPCOM } from '../../data/partners.js';
 import {
   inputStyle, card, titleStyle, subStyle, priceStyle, message, Field, Row, Button, Chip, Stars, Rating,
   SourceGroups, PartnerLinks, PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
@@ -84,17 +83,6 @@ export default function HotelsSection({ t, onBook, onSearched }) {
         <Field label={t.hotelCity}>
           <input value={city} onChange={(e) => setCity(e.target.value)} placeholder={t.hotelPlaceholder} style={inputStyle} />
         </Field>
-        <div>
-          <div style={{ ...subStyle, marginBottom: 6 }}>{t.popularDestinations}</div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-            {POPULAR_DESTINATIONS.map(({ city: name }) => (
-              <button key={name} type="button" onClick={() => searchDestination(name)} style={{
-                padding: '6px 11px', borderRadius: 999, cursor: 'pointer', fontFamily: 'inherit', fontSize: 12.5,
-                border: '1px solid rgba(120,170,255,0.28)', background: 'rgba(30,70,150,0.22)', color: '#cfe4ff',
-              }}>{name}</button>
-            ))}
-          </div>
-        </div>
         <Party t={t} adults={adults} setAdults={setAdults} childAges={childAges} setChildAges={setChildAges}
           petKind={petKind} setPetKind={setPetKind} petCount={petCount} setPetCount={setPetCount} />
         <Row>
@@ -124,8 +112,6 @@ export default function HotelsSection({ t, onBook, onSearched }) {
         <>
           {/* Echte Angebote zuerst — der Partnerblock steht vor unseren Beispieldaten. */}
           <PartnerLinks t={t} partner={CHECK24.name} links={[{ key: 'pauschalreise', url: CHECK24.pauschalreise }]} />
-          {/* CHECK24 hat bei uns nur Pauschalreise; reine Hotelsuche deckt Expedia ab. */}
-          <PartnerLinks t={t} partner={EXPEDIA.name} links={[{ key: 'hotel', url: EXPEDIA.hotel }]} />
           <PartnerLinks t={t} partner={TRIPCOM.name} links={[{ key: 'hotel', url: TRIPCOM.hotel }]} />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
             <div style={{ color: '#dcefff', fontWeight: 600 }}>

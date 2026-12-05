@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `Primerjava pri našem partnerju ${name}`,
   adLabel: 'Oglas · partnerska povezava',
   partnerNote: (name) => `Primerjava poteka pri ${name}. Mi za to prejmemo provizijo, za vas pa se cena ne spremeni.`,
-  partnerLinks: { kredit: 'Primerjava kreditov', baufinanzierung: 'Stanovanjski kredit', krankenzusatz: 'Dopolnilno zdravstveno zavarovanje', haftpflicht: 'Zavarovanje odgovornosti', kfz: 'Avtomobilsko zavarovanje', motorrad: 'Zavarovanje motorja' },
+  partnerLinks: { kreditkarte: `Kreditna kartica s potovalnim zavarovanjem`, girokonto: `Brezplačen tekoči račun`, pauschalreise: `Paket: let + hotel`, mietwagen: `Primerjaj najem vozil`, hotel: `Primerjaj hotele`, flug: `Primerjaj lete`, kredit: 'Primerjava kreditov', baufinanzierung: 'Stanovanjski kredit', krankenzusatz: 'Dopolnilno zdravstveno zavarovanje', haftpflicht: 'Zavarovanje odgovornosti', kfz: 'Avtomobilsko zavarovanje', motorrad: 'Zavarovanje motorja' },
   sources: { direct: 'Neposredno pri nas', partnerA: 'Partnerski kanal A (vzorčni podatki)', partnerB: 'Partnerski kanal B (vzorčni podatki)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'ponudba', two: 'ponudbi', few: 'ponudbe', other: 'ponudb' })}`,
   back: 'Nazaj na globus',
@@ -327,7 +327,6 @@ export default {
   privacy: `Zasebnost`,
   terms: `Pogoji`,
   retrySearch: `Ponovi iskanje`,
-  popularDestinations: `Priljubljene destinacije — iskanje z enim klikom`,
   operatedBy: (name) => `izvaja ${name}`,
   ticketedBy: (name) => `Vozovnico izda ${name}`,
   cardFailed: `Kartica ni bila potrjena. Preverite podatke ali uporabite drugo kartico.`,
@@ -339,4 +338,6 @@ export default {
   liveNote: `Nakup ustvari zavezujočo prevozno pogodbo z letalsko družbo. Vozovnica se izda takoj, znesek pa bremeni. Letalske vozovnice so praviloma izvzete iz pravice do odstopa.`,
   liveConfirm: `Preveril sem let, imena in podatke ter kupujem zavezujoče.`,
   loanExample: `Reprezentativni primer (§ 17 PAngV): znesek kredita 10.000 €, doba 48 mesecev, fiksna obrestna mera 6,49 % letno, EOM 6,68 %, 48 obrokov po 236,94 €, skupaj 11.373,12 €. Posredovano prek našega partnerja; kreditodajalec je zadevna institucija.`,
+  poweredBy: (name) => `Primerjavo in rezervacijo zagotavlja ${name}. Za to prejmemo provizijo; za vas se cena ne spremeni.`,
+  partnerOnly: `Cene in razpoložljivost preverite neposredno pri našem partnerju. Tu namenoma ne prikazujemo vzorčnih cen — rezervacija poteka pri partnerju, cena pa je za vas enaka.`,
 };

@@ -7,8 +7,7 @@ import {
   money, localDate, daysBetween, fmtDate, Segmented, PartnerLinks,
   PartnerOnlyNote, SHOW_SAMPLE_RESULTS,
 } from '../ui.jsx';
-import { EXPEDIA, FLIGHT_PARTNER_LINKS, TRIPCOM } from '../../data/partners.js';
-import { POPULAR_DESTINATIONS } from '../../data/destinations.js';
+import { TRIPCOM } from '../../data/partners.js';
 
 // "PT11H5M" → "11 Std. 05 Min."
 function formatDuration(iso, t) {
@@ -182,19 +181,6 @@ export default function FlightsSection({ t, onBook, onRoute, onSearched }) {
                 }}
               >⇄</button>
               <AirportInput value={leg.dest} onChange={(v) => setLeg(i, { dest: v })} label={t.flightDestination} t={t} />
-              {i === 0 && (
-                <div style={{ width: '100%' }}>
-                  <div style={{ ...subStyle, marginBottom: 6 }}>{t.popularDestinations}</div>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-                    {POPULAR_DESTINATIONS.map(({ city, iata }) => (
-                      <button key={iata} type="button" onClick={() => setLeg(0, { dest: { iataCode: iata, name: city, cityName: city, type: 'airport' } })} style={{
-                        padding: '6px 11px', borderRadius: 999, cursor: 'pointer', fontFamily: 'inherit', fontSize: 12.5,
-                        border: '1px solid rgba(120,170,255,0.28)', background: 'rgba(30,70,150,0.22)', color: '#cfe4ff',
-                      }}>{city} · {iata}</button>
-                    ))}
-                  </div>
-                </div>
-              )}
               <Field label={t.flightDate} grow={0} style={{ minWidth: 160 }}>
                 <input type="date" required min={i === 0 ? localDate(0) : legs[i - 1].date} value={leg.date}
                   onChange={(e) => {
@@ -254,7 +240,6 @@ export default function FlightsSection({ t, onBook, onRoute, onSearched }) {
             data.length === 0
               ? <div style={{ ...message, color: 'rgba(160,210,255,0.6)' }}>{t.noResults}</div>
               : <>
-                  <PartnerLinks t={t} partner={EXPEDIA.name} links={FLIGHT_PARTNER_LINKS} />
                   <PartnerLinks t={t} partner={TRIPCOM.name} links={[{ key: 'flug', url: TRIPCOM.flug }]} />
                   {/* Testpreise gehören nicht auf eine Seite, die live ist. */}
                   {meta?.test && !SHOW_SAMPLE_RESULTS

@@ -20,7 +20,7 @@ export default {
   partnerBlock: (name) => `Palyginimas pas mūsų partnerį ${name}`,
   adLabel: 'Reklama · partnerio nuoroda',
   partnerNote: (name) => `Palyginimas vyksta ${name} svetainėje. Mes už tai gauname komisinį, o jums kaina nesikeičia.`,
-  partnerLinks: { kredit: 'Paskolų palyginimas', baufinanzierung: 'Būsto paskola', krankenzusatz: 'Papildomas sveikatos draudimas', haftpflicht: 'Civilinės atsakomybės draudimas', kfz: 'Automobilio draudimas', motorrad: 'Motociklo draudimas' },
+  partnerLinks: { kreditkarte: `Kredito kortelė su kelionių draudimu`, girokonto: `Nemokama atsiskaitomoji sąskaita`, pauschalreise: `Paketas: skrydis + viešbutis`, mietwagen: `Palyginti automobilių nuomą`, hotel: `Palyginti viešbučius`, flug: `Palyginti skrydžius`, kredit: 'Paskolų palyginimas', baufinanzierung: 'Būsto paskola', krankenzusatz: 'Papildomas sveikatos draudimas', haftpflicht: 'Civilinės atsakomybės draudimas', kfz: 'Automobilio draudimas', motorrad: 'Motociklo draudimas' },
   sources: { direct: 'Tiesiogiai pas mus', partnerA: 'Partnerio kanalas A (pavyzdiniai duomenys)', partnerB: 'Partnerio kanalas B (pavyzdiniai duomenys)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'pasiūlymas', few: 'pasiūlymai', many: 'pasiūlymo', other: 'pasiūlymų' })}`,
   back: 'Atgal į gaublį',
@@ -390,7 +390,6 @@ export default {
   privacy: `Privatumas`,
   terms: `Sąlygos`,
   retrySearch: `Ieškoti dar kartą`,
-  popularDestinations: `Populiarios kryptys — paieška vienu spustelėjimu`,
   operatedBy: (name) => `vykdo ${name}`,
   ticketedBy: (name) => `Bilietą išduoda ${name}`,
   cardFailed: `Kortelė nepatvirtinta. Patikrinkite duomenis arba naudokite kitą kortelę.`,
@@ -402,4 +401,6 @@ export default {
   liveNote: `Pirkimas sukuria įpareigojančią vežimo sutartį su oro linijomis. Bilietas išduodamas iš karto, suma nuskaitoma. Lėktuvo bilietams atsisakymo teisė paprastai netaikoma.`,
   liveConfirm: `Patikrinau skrydį, vardus ir duomenis ir perku įpareigojančiai.`,
   loanExample: `Reprezentatyvus pavyzdys (§ 17 PAngV): paskolos suma 10 000 €, terminas 48 mėn., fiksuotos palūkanos 6,49 % per metus, BVKKMN 6,68 %, 48 įmokos po 236,94 €, iš viso 11 373,12 €. Tarpininkaujama per mūsų partnerį; kreditorius — atitinkama įstaiga.`,
+  poweredBy: (name) => `Palyginimą ir rezervaciją teikia ${name}. Už tai gauname komisinius; jums kaina nesikeičia.`,
+  partnerOnly: `Kainas ir laisvas vietas tikrinkite tiesiogiai pas mūsų partnerį. Čia sąmoningai nerodome pavyzdinių kainų — rezervacija vyksta pas partnerį, o kaina jums ta pati.`,
 };

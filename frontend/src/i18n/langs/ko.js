@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `제휴사 ${name}에서 비교하기`,
   adLabel: '광고 · 제휴 링크',
   partnerNote: (name) => `비교는 ${name}에서 진행됩니다. 저희는 이에 대한 수수료를 받지만, 고객님이 내는 가격은 달라지지 않습니다.`,
-  partnerLinks: { kredit: '대출 비교', baufinanzierung: '주택담보대출', krankenzusatz: '보완 건강보험', haftpflicht: '배상책임보험', kfz: '자동차보험', motorrad: '오토바이 보험' },
+  partnerLinks: { kreditkarte: `여행자보험 포함 신용카드`, girokonto: `수수료 없는 입출금 계좌`, pauschalreise: `패키지: 항공권 + 호텔`, mietwagen: `렌터카 비교`, hotel: `호텔 비교`, flug: `항공권 비교`, kredit: '대출 비교', baufinanzierung: '주택담보대출', krankenzusatz: '보완 건강보험', haftpflicht: '배상책임보험', kfz: '자동차보험', motorrad: '오토바이 보험' },
   sources: { direct: '당사에서 직접 등록', partnerA: '제휴 채널 A (예시 데이터)', partnerB: '제휴 채널 B (예시 데이터)' },
   offersFrom: (n) => `상품 ${n}건`,
   back: '지구본으로 돌아가기',
@@ -321,7 +321,6 @@ export default {
   privacy: `개인정보`,
   terms: `이용조건`,
   retrySearch: `다시 검색`,
-  popularDestinations: `인기 목적지 — 클릭 한 번으로 검색`,
   operatedBy: (name) => `운항: ${name}`,
   ticketedBy: (name) => `발권: ${name}`,
   cardFailed: `카드가 확인되지 않았습니다. 정보를 확인하거나 다른 카드를 사용해 주세요.`,
@@ -333,4 +332,6 @@ export default {
   liveNote: `구매하면 항공사와의 운송 계약이 확정됩니다. 항공권은 즉시 발권되고 금액이 청구됩니다. 항공권은 통상 청약철회 대상에서 제외됩니다.`,
   liveConfirm: `항공편, 이름, 세부 정보를 확인했으며 확정 구매합니다.`,
   loanExample: `대표 예시(§ 17 PAngV): 대출금 10,000 €, 기간 48개월, 고정 금리 연 6.49 %, 실질 연이율 6.68 %, 48회 × 236.94 €, 총액 11,373.12 €. 당사 제휴사를 통한 중개이며 대주는 해당 금융기관입니다.`,
+  poweredBy: (name) => `비교와 예약은 ${name}에서 제공합니다. 당사는 수수료를 받지만 고객님의 가격은 달라지지 않습니다.`,
+  partnerOnly: `요금과 잔여 수량은 파트너 사이트에서 직접 확인하세요. 여기에서는 예시 가격을 일부러 표시하지 않습니다. 예약은 파트너에서 진행되며 가격은 동일합니다.`,
 };

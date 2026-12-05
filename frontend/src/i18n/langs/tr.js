@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `İş ortağımız ${name} üzerinden karşılaştırın`,
   adLabel: 'Reklam · iş ortağı bağlantısı',
   partnerNote: (name) => `Karşılaştırma ${name} üzerinde yapılır. Bunun için komisyon alıyoruz, sizin ödeyeceğiniz fiyat değişmiyor.`,
-  partnerLinks: { kredit: 'Kredi karşılaştırma', baufinanzierung: 'Konut kredisi', krankenzusatz: 'Tamamlayıcı sağlık sigortası', haftpflicht: 'Sorumluluk sigortası', kfz: 'Kasko ve trafik sigortası', motorrad: 'Motosiklet sigortası' },
+  partnerLinks: { kreditkarte: `Seyahat sigortalı kredi kartı`, girokonto: `Ücretsiz vadesiz hesap`, pauschalreise: `Paket: uçuş + otel`, mietwagen: `Araç kiralamayı karşılaştır`, hotel: `Otelleri karşılaştır`, flug: `Uçuşları karşılaştır`, kredit: 'Kredi karşılaştırma', baufinanzierung: 'Konut kredisi', krankenzusatz: 'Tamamlayıcı sağlık sigortası', haftpflicht: 'Sorumluluk sigortası', kfz: 'Kasko ve trafik sigortası', motorrad: 'Motosiklet sigortası' },
   sources: { direct: 'Doğrudan bizde listeleniyor', partnerA: 'Ortak kanalı A (örnek veriler)', partnerB: 'Ortak kanalı B (örnek veriler)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'teklif', other: 'teklif' })}`,
   back: 'Küreye dön',
@@ -328,7 +328,6 @@ export default {
   privacy: `Gizlilik`,
   terms: `Koşullar`,
   retrySearch: `Aramayı yinele`,
-  popularDestinations: `Popüler destinasyonlar — tek tıkla ara`,
   operatedBy: (name) => `${name} tarafından işletiliyor`,
   ticketedBy: (name) => `Bileti ${name} düzenliyor`,
   cardFailed: `Kart doğrulanmadı. Bilgileri kontrol edin veya başka bir kart kullanın.`,
@@ -340,4 +339,6 @@ export default {
   liveNote: `Satın alma, havayoluyla bağlayıcı bir taşıma sözleşmesi oluşturur. Bilet hemen düzenlenir ve tutar tahsil edilir. Uçak biletleri genellikle cayma hakkının dışındadır.`,
   liveConfirm: `Uçuşu, isimleri ve ayrıntıları kontrol ettim ve bağlayıcı olarak satın alıyorum.`,
   loanExample: `Temsili örnek (§ 17 PAngV): kredi tutarı 10.000 €, vade 48 ay, sabit faiz yıllık %6,49, efektif yıllık faiz %6,68, 48 taksit × 236,94 €, toplam 11.373,12 €. Ortağımız aracılığıyla; kredi veren ilgili kurumdur.`,
+  poweredBy: (name) => `Karşılaştırma ve rezervasyon ${name} tarafından sağlanır. Bunun için komisyon alıyoruz; sizin için fiyat değişmez.`,
+  partnerOnly: `Fiyatları ve müsaitliği doğrudan iş ortağımızda kontrol edin. Burada bilinçli olarak örnek fiyat göstermiyoruz — rezervasyon iş ortağında yapılır ve fiyat sizin için aynıdır.`,
 };

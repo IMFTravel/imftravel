@@ -19,7 +19,7 @@ export default {
   partnerBlock: (name) => `Porównanie u naszego partnera ${name}`,
   adLabel: 'Reklama · link partnerski',
   partnerNote: (name) => `Porównanie odbywa się u ${name}. Otrzymujemy za to prowizję, a cena dla Ciebie się nie zmienia.`,
-  partnerLinks: { kredit: 'Porównanie kredytów', baufinanzierung: 'Kredyt hipoteczny', krankenzusatz: 'Dodatkowe ubezpieczenie zdrowotne', haftpflicht: 'Ubezpieczenie OC', kfz: 'Ubezpieczenie samochodu', motorrad: 'Ubezpieczenie motocykla' },
+  partnerLinks: { kreditkarte: `Karta kredytowa z ubezpieczeniem podróżnym`, girokonto: `Darmowe konto osobiste`, pauschalreise: `Pakiet: lot + hotel`, mietwagen: `Porównaj wypożyczalnie aut`, hotel: `Porównaj hotele`, flug: `Porównaj loty`, kredit: 'Porównanie kredytów', baufinanzierung: 'Kredyt hipoteczny', krankenzusatz: 'Dodatkowe ubezpieczenie zdrowotne', haftpflicht: 'Ubezpieczenie OC', kfz: 'Ubezpieczenie samochodu', motorrad: 'Ubezpieczenie motocykla' },
   sources: { direct: 'Bezpośrednio u nas', partnerA: 'Kanał partnerski A (dane przykładowe)', partnerB: 'Kanał partnerski B (dane przykładowe)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'oferta', few: 'oferty', many: 'ofert', other: 'oferty' })}`,
   back: 'Powrót do globusa',
@@ -327,7 +327,6 @@ export default {
   privacy: `Prywatność`,
   terms: `Warunki`,
   retrySearch: `Szukaj ponownie`,
-  popularDestinations: `Popularne kierunki — wyszukaj jednym kliknięciem`,
   operatedBy: (name) => `obsługiwany przez ${name}`,
   ticketedBy: (name) => `Bilet wystawia ${name}`,
   cardFailed: `Karta nie została potwierdzona. Sprawdź dane lub użyj innej karty.`,
@@ -339,4 +338,6 @@ export default {
   liveNote: `Zakup tworzy wiążącą umowę przewozu z linią lotniczą. Bilet jest wystawiany natychmiast, a kwota pobierana. Bilety lotnicze są z reguły wyłączone z prawa odstąpienia.`,
   liveConfirm: `Sprawdziłem lot, nazwiska i dane i kupuję wiążąco.`,
   loanExample: `Przykład reprezentatywny (§ 17 PAngV): kwota kredytu 10 000 €, okres 48 miesięcy, stałe oprocentowanie 6,49 % w skali roku, RRSO 6,68 %, 48 rat po 236,94 €, łącznie 11 373,12 €. Pośrednictwo przez naszego partnera; kredytodawcą jest dana instytucja.`,
+  poweredBy: (name) => `Porównanie i rezerwację zapewnia ${name}. Otrzymujemy za to prowizję; dla Ciebie cena się nie zmienia.`,
+  partnerOnly: `Ceny i dostępność sprawdź bezpośrednio u naszego partnera. Celowo nie pokazujemy tu przykładowych cen — rezerwacja odbywa się u partnera, a cena dla Ciebie jest taka sama.`,
 };

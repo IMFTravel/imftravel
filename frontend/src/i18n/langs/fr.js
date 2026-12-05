@@ -17,7 +17,7 @@ export default {
   partnerBlock: (name) => `Comparez chez notre partenaire ${name}`,
   adLabel: 'Publicité · lien partenaire',
   partnerNote: (name) => `La comparaison se fait chez ${name}. Nous percevons une commission ; pour vous, le prix reste le même.`,
-  partnerLinks: { kredit: 'Comparateur de crédits', baufinanzierung: 'Crédit immobilier', krankenzusatz: 'Complémentaire santé', haftpflicht: 'Responsabilité civile', kfz: 'Assurance auto', motorrad: 'Assurance moto' },
+  partnerLinks: { kreditkarte: `Carte de crédit avec assurance voyage`, girokonto: `Compte courant gratuit`, pauschalreise: `Forfait : vol + hôtel`, mietwagen: `Comparer les locations de voiture`, hotel: `Comparer les hôtels`, flug: `Comparer les vols`, kredit: 'Comparateur de crédits', baufinanzierung: 'Crédit immobilier', krankenzusatz: 'Complémentaire santé', haftpflicht: 'Responsabilité civile', kfz: 'Assurance auto', motorrad: 'Assurance moto' },
   sources: { direct: 'Proposé directement chez nous', partnerA: 'Canal partenaire A (données d’exemple)', partnerB: 'Canal partenaire B (données d’exemple)' },
   offersFrom: (n) => `${n} ${p(n, { one: 'offre', other: 'offres' })}`,
   back: 'Retour au globe',
@@ -320,7 +320,6 @@ export default {
   privacy: `Confidentialité`,
   terms: `Conditions`,
   retrySearch: `Relancer la recherche`,
-  popularDestinations: `Destinations populaires — recherche en un clic`,
   operatedBy: (name) => `exploité par ${name}`,
   ticketedBy: (name) => `Billet émis par ${name}`,
   cardFailed: `La carte n'a pas été confirmée. Vérifiez les données ou utilisez une autre carte.`,
@@ -332,4 +331,6 @@ export default {
   liveNote: `L'achat crée un contrat de transport ferme avec la compagnie aérienne. Le billet est émis immédiatement et le montant est débité. Les billets d'avion sont en principe exclus du droit de rétractation.`,
   liveConfirm: `J'ai vérifié le vol, les noms et les détails et j'achète fermement.`,
   loanExample: `Exemple représentatif (§ 17 PAngV) : montant du prêt 10 000 €, durée 48 mois, taux débiteur fixe 6,49 % par an, TAEG 6,68 %, 48 mensualités de 236,94 €, montant total 11 373,12 €. Intermédiation par notre partenaire ; le prêteur est l'établissement concerné.`,
+  poweredBy: (name) => `La comparaison et la réservation sont assurées par ${name}. Nous percevons une commission ; pour vous, le prix ne change pas.`,
+  partnerOnly: `Vérifiez les prix et les disponibilités directement chez notre partenaire. Nous n'affichons volontairement aucun prix d'exemple ici — la réservation se fait chez le partenaire et le prix est le même pour vous.`,
 };
